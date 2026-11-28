@@ -76,7 +76,7 @@
       "recipient_id": "edc402f7-abac-eafe-2aae-3fdcd8d1bb8a-C",
       "name": "AMERISOURCEBERGEN DRUG CORP",
       "uei": "KABZK8W6PQT3",
-      "amount": 20119448921,
+      "amount": 20119493441,
       "tags": []
     },
     "b52d549e-73f7-a818-8c63-4a75904c9df5-C": {
@@ -97,7 +97,7 @@
       "recipient_id": "9c708c7c-f339-5fc8-0455-a5aaea1d2da5-C",
       "name": "ATLANTIC DIVING SUPPLY, INC.",
       "uei": "GJMSFBCNMSK3",
-      "amount": 16116195632,
+      "amount": 16116220712,
       "tags": [
         "small"
       ]
@@ -141,7 +141,7 @@
       "recipient_id": "fe5366b4-84c8-12ff-126f-f123de29819c-C",
       "name": "AMENTUM SERVICES, INC.",
       "uei": "QEMLRQA7PLG4",
-      "amount": 11736880994,
+      "amount": 11736948574,
       "tags": []
     },
     "27de0316-220e-8297-411f-f99b6f60443a-C": {
@@ -214,7 +214,7 @@
       "recipient_id": "5ddb264f-234b-872c-2571-4731fde123c6-C",
       "name": "LEIDOS, INC.",
       "uei": "UE9QJD4KK1L6",
-      "amount": 9476426272,
+      "amount": 9476522048,
       "tags": []
     },
     "8a3a5525-3218-a488-db0e-4823241ceb90-C": {
@@ -531,7 +531,7 @@
       "recipient_id": "b60fab9a-d60a-1c33-1470-2729b041737f-C",
       "name": "W S DARLEY & CO",
       "uei": "TENRPZGMAGJ6",
-      "amount": 4489783016,
+      "amount": 4489828248,
       "tags": [
         "small"
       ]
@@ -891,7 +891,7 @@
       "recipient_id": "3792ca7f-d5d2-d89c-872b-8c64e4e6390e-C",
       "name": "FCN, INC.",
       "uei": "JEANDJTZ8HJ3",
-      "amount": 3013984671,
+      "amount": 3014044149,
       "tags": [
         "wosb",
         "small"
@@ -1048,7 +1048,7 @@
       "recipient_id": "f1addd3f-8f09-bd87-cec8-f143401629ba-C",
       "name": "NOBLE SUPPLY & LOGISTICS, LLC",
       "uei": "YLE5AAYNVPK6",
-      "amount": 2539020478,
+      "amount": 2539032670,
       "tags": [
         "small"
       ]
@@ -1273,7 +1273,7 @@
       "recipient_id": "038feb1d-f65f-cb60-0833-9e70db12d7b7-C",
       "name": "SUPPLYCORE LLC",
       "uei": "HTYJC5P9ZMH5",
-      "amount": 1995759307,
+      "amount": 1996001201,
       "tags": [
         "small"
       ]
@@ -1296,7 +1296,7 @@
       "recipient_id": "bf9cd280-b7a0-642a-5795-f5156204f71a-C",
       "name": "ASRC FEDERAL FACILITIES LOGISTICS, LLC",
       "uei": "MA1VZ6667CB1",
-      "amount": 1335898922,
+      "amount": 1335955762,
       "tags": [
         "8a",
         "small"
@@ -2205,7 +2205,7 @@
       "recipient_id": "70cfcc5e-6463-439c-995c-5d2e7305f4ac-C",
       "name": "FLEET VEHICLE SOURCE INC",
       "uei": "CGAKREGGN9J3",
-      "amount": 1118832466,
+      "amount": 1121170024,
       "tags": [
         "sdvosb",
         "small"
@@ -2257,7 +2257,7 @@
       "recipient_id": "99253b24-712b-034b-e1a4-77c8e86b4b5b-C",
       "name": "COUNTERTRADE PRODUCTS, INC.",
       "uei": "CN4KSKX2UQY5",
-      "amount": 1081533053,
+      "amount": 1081603559,
       "tags": [
         "wosb",
         "small"
@@ -2926,7 +2926,7 @@
       "recipient_id": "456a17c9-3bd9-f107-77ee-816e474d173e-C",
       "name": "STERLING COMPUTERS CORPORATION",
       "uei": "YZTLALWM4UC7",
-      "amount": 766045642,
+      "amount": 766220378,
       "tags": [
         "wosb",
         "small"
@@ -2943,7 +2943,7 @@
       "recipient_id": "e0b0d75c-c687-575d-b178-a3ea2944f3b1-C",
       "name": "DMS PHARMACEUTICAL GROUP INC",
       "uei": "PX72BSBQTKJ3",
-      "amount": 761362083,
+      "amount": 761481114,
       "tags": [
         "wosb",
         "small"
@@ -3895,7 +3895,7 @@
       "recipient_id": "88b54a53-a6bb-87a0-c4c9-391906338911-C",
       "name": "SDV OFFICE SYSTEMS LLC",
       "uei": "H4F8YGMM78K6",
-      "amount": 564285414,
+      "amount": 564286215,
       "tags": [
         "sdvosb",
         "small"
@@ -5082,7 +5082,7 @@
       "recipient_id": "45e59e37-b289-1207-3481-6c9bea251dd8-C",
       "name": "TRILLAMED LLC",
       "uei": "GW9FLBWB5625",
-      "amount": 421633950,
+      "amount": 421735637,
       "tags": [
         "sdvosb",
         "small"
@@ -6595,7 +6595,7 @@
       "recipient_id": "385fc558-6774-83d9-9b51-953dec04283b-C",
       "name": "BAHFED CORP",
       "uei": "TQ2KDQLRL8F1",
-      "amount": 317928388,
+      "amount": 317961607,
       "tags": [
         "hubzone",
         "small"
@@ -8092,7 +8092,7 @@
       "recipient_id": "bdd5f849-ac5b-3acf-dd57-ab2a84b3335e-C",
       "name": "BEACON POINT ASSOCIATES LLC",
       "uei": "L97MMG5VW9N7",
-      "amount": 253553961,
+      "amount": 253816040,
       "tags": [
         "sdvosb",
         "small"
@@ -8884,7 +8884,7 @@
       "recipient_id": "00083d9e-a764-866f-6f50-a750efc77659-C",
       "name": "STRATEGIC COMMUNICATIONS LLC",
       "uei": "LJZRP7SE5LN4",
-      "amount": 226620256,
+      "amount": 226645685,
       "tags": [
         "wosb",
         "small"
@@ -9048,7 +9048,7 @@
       "recipient_id": "9371b086-8782-4452-2811-e33b46e17b11-C",
       "name": "VETERANS HEALTHCARE SUPPLY SOLUTIONS, INC",
       "uei": "TLTXKMLQEYU9",
-      "amount": 220712513,
+      "amount": 220714443,
       "tags": [
         "sdvosb",
         "small"
@@ -15260,8 +15260,9 @@
       "recipient_id": "de680a27-9f59-f480-75c3-dc87185c9946-C",
       "name": "NORTHERN MANAGEMENT SERVICES, INC.",
       "uei": "NUSXWN6MXGL7",
-      "amount": 128917760,
+      "amount": 5700,
       "tags": [
+        "hubzone",
         "small"
       ]
     },
@@ -36596,8 +36597,9 @@
       "recipient_id": "6320a044-fafb-b85b-d02e-1f3759dd19b8-C",
       "name": "JTF BUSINESS SYSTEMS CORPORATION",
       "uei": "CM3CXMWM13T5",
-      "amount": 47960980,
+      "amount": 17073,
       "tags": [
+        "hubzone",
         "small"
       ]
     },
@@ -44665,10 +44667,11 @@
       "recipient_id": "43c9c569-1f60-513f-8aef-247dcfd95a37-C",
       "name": "MARTINEZ SERVICES, INC.",
       "uei": "ENH2ALXFPGV5",
-      "amount": 37604673,
+      "amount": 5000,
       "tags": [
         "8a",
         "wosb",
+        "hubzone",
         "small"
       ]
     },
@@ -50193,9 +50196,10 @@
       "recipient_id": "e2db5ca5-8350-297d-9185-76f1fdd9ce64-C",
       "name": "ANDERSON PLACE CONSTRUCTION LLC",
       "uei": "Z7RLSDJWKVM5",
-      "amount": 21874975,
+      "amount": 43342,
       "tags": [
         "8a",
+        "hubzone",
         "small"
       ]
     },
@@ -51058,10 +51062,11 @@
       "recipient_id": "de3c2430-3fed-d137-27ff-4dae7e1c893b-C",
       "name": "ACTS GROUP, INC.",
       "uei": "LJDSZLBB34D3",
-      "amount": 19490497,
+      "amount": 7209,
       "tags": [
         "8a",
         "sdvosb",
+        "hubzone",
         "small"
       ]
     },
@@ -56155,9 +56160,10 @@
       "recipient_id": "f83c7796-8222-79dd-3d84-60b14442afd2-C",
       "name": "BLACK BAY AEROSPACE LLC",
       "uei": "HFB6PKL8RML4",
-      "amount": 16173711,
+      "amount": 6568,
       "tags": [
         "sdvosb",
+        "hubzone",
         "small"
       ]
     },
@@ -67380,9 +67386,10 @@
       "recipient_id": "9a5426e8-8fca-948a-de55-9bf0f6ea949d-C",
       "name": "THE STRONGHOLD GROUP LLC",
       "uei": "DDHNZWTJZ1G3",
-      "amount": 12753756,
+      "amount": 36397,
       "tags": [
         "sdvosb",
+        "hubzone",
         "small"
       ]
     },
@@ -68848,11 +68855,12 @@
       "recipient_id": "4ed85ad5-f0c4-8ad5-8535-d461931b52a9-C",
       "name": "BAILEY'S PREMIER SERVICES, LLC",
       "uei": "EWL6YVEH7PL3",
-      "amount": 10236264,
+      "amount": 26236,
       "tags": [
         "8a",
         "sdvosb",
         "wosb",
+        "hubzone",
         "small"
       ]
     },
@@ -74600,10 +74608,11 @@
       "recipient_id": "5c715967-ef4f-f5c5-2767-5a93d54e198c-C",
       "name": "FAYZAMERICA LLC",
       "uei": "CPT9SBUYYX88",
-      "amount": 9913699,
+      "amount": 39000,
       "tags": [
         "8a",
         "sdvosb",
+        "hubzone",
         "small"
       ]
     },
@@ -85185,9 +85194,10 @@
       "recipient_id": "a3a0bc71-1442-cbe4-55b8-cbe4733280ff-C",
       "name": "INSTALACIONES FULYES INC",
       "uei": "MX3BM1MZT1Q4",
-      "amount": 6845544,
+      "amount": 3856,
       "tags": [
         "8a",
+        "hubzone",
         "small"
       ]
     },
@@ -97287,9 +97297,10 @@
       "recipient_id": "c37a9052-184c-f46c-8d5e-f54520dd36b6-C",
       "name": "MAX CYBERSECURITY LLC",
       "uei": "XGABT7PNXAN9",
-      "amount": 4067567,
+      "amount": 24632,
       "tags": [
         "8a",
+        "hubzone",
         "small"
       ]
     },
@@ -99672,9 +99683,10 @@
       "recipient_id": "3d2dfe46-34a0-30af-1cdb-8f0daee362d3-C",
       "name": "CMEC LLC",
       "uei": "LFW7CTGKBF89",
-      "amount": 3367897,
+      "amount": 23790,
       "tags": [
         "sdvosb",
+        "hubzone",
         "small"
       ]
     },
@@ -108485,9 +108497,10 @@
       "recipient_id": "3a3af6b4-ebf6-41ae-0416-0b28ff377a7e-C",
       "name": "BIG C CONSTRUCTION, L.L.C",
       "uei": "LZCXKCPHBNF4",
-      "amount": 2848930,
+      "amount": 16370,
       "tags": [
         "8a",
+        "hubzone",
         "small"
       ]
     },
@@ -117450,9 +117463,10 @@
       "recipient_id": "690d413e-e24c-1d82-914f-9bc4bd949c38-C",
       "name": "RAL INVESTMENT CORPORATION",
       "uei": "D6XCSLLLB757",
-      "amount": 2148319,
+      "amount": 20311,
       "tags": [
         "8a",
+        "hubzone",
         "small"
       ]
     },
@@ -130940,6 +130954,2866 @@
         "hubzone",
         "small"
       ]
+    },
+    "22cbaf80-3c51-1e74-a6dd-c45cf7a1ad67-C": {
+      "recipient_id": "22cbaf80-3c51-1e74-a6dd-c45cf7a1ad67-C",
+      "name": "ISLAND ENTERPRISES INC",
+      "uei": "N63AC8K5V6Y9",
+      "amount": 47895,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5667d62b-d83f-d0f4-d8ba-672cd5e82ac7-C": {
+      "recipient_id": "5667d62b-d83f-d0f4-d8ba-672cd5e82ac7-C",
+      "name": "TRI-JET PRECISION CUTTING SERVICES LLC",
+      "uei": "GWG7FZMPJQK8",
+      "amount": 47540,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "45a8f4da-dab9-3d8a-736f-ec2c93e5fbb2-C": {
+      "recipient_id": "45a8f4da-dab9-3d8a-736f-ec2c93e5fbb2-C",
+      "name": "KEYSTONE SPECIALTY CONSTRUCTION LLC",
+      "uei": "FR8UVNGMM314",
+      "amount": 47323,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "854203eb-e0e1-9866-6c50-d5edd8cf6edd-C": {
+      "recipient_id": "854203eb-e0e1-9866-6c50-d5edd8cf6edd-C",
+      "name": "KEN TILLAGE CONSTRUCTION CO LLC",
+      "uei": "HQPFN2WYJQK4",
+      "amount": 46811,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "168faa0d-d0ac-8c6c-1465-b4a971cfa96f-C": {
+      "recipient_id": "168faa0d-d0ac-8c6c-1465-b4a971cfa96f-C",
+      "name": "SAVILINX, LLC",
+      "uei": "SGBEAL2G16R6",
+      "amount": 46667,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "20e7916a-47eb-021a-8bed-a14963b31232-C": {
+      "recipient_id": "20e7916a-47eb-021a-8bed-a14963b31232-C",
+      "name": "KAMO MANUFACTURING CO INC",
+      "uei": "SKX5MJLRETB9",
+      "amount": 46563,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "9fe816c7-1d57-4fb6-8d62-c14eb67931ad-C": {
+      "recipient_id": "9fe816c7-1d57-4fb6-8d62-c14eb67931ad-C",
+      "name": "AMERICAN VALLEY AVIATION, INC.",
+      "uei": "J1DDN61JMAQ5",
+      "amount": 45590,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "a2115d49-b095-32d2-5e9b-4b973c233416-C": {
+      "recipient_id": "a2115d49-b095-32d2-5e9b-4b973c233416-C",
+      "name": "DUSTIN SMITH",
+      "uei": "MS8XCZEGZQ96",
+      "amount": 45450,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "fa82596c-1746-cc3a-fbf0-b3e8024e6948-C": {
+      "recipient_id": "fa82596c-1746-cc3a-fbf0-b3e8024e6948-C",
+      "name": "PRECISION METAL FINISHERS, INC",
+      "uei": "L5MJDNGL4JA5",
+      "amount": 45259,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "1dd86b35-2ca7-2b52-fb1d-b1970930173f-C": {
+      "recipient_id": "1dd86b35-2ca7-2b52-fb1d-b1970930173f-C",
+      "name": "SOLAR STIK INC",
+      "uei": "VGS5EVHKJNR8",
+      "amount": 45256,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d9263270-86d2-d812-4c2c-866dc9ad974f-C": {
+      "recipient_id": "d9263270-86d2-d812-4c2c-866dc9ad974f-C",
+      "name": "REGIS SOUTHERN, INC.",
+      "uei": "X93GTCUFSE18",
+      "amount": 45096,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "c52b8f37-144e-6cff-81c4-cbed8461b63e-C": {
+      "recipient_id": "c52b8f37-144e-6cff-81c4-cbed8461b63e-C",
+      "name": "SAVVY BUSINESS INC",
+      "uei": "NU13KX9X1F77",
+      "amount": 45056,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "fd488511-b1bc-0ef1-3d78-93361adbd5c2-C": {
+      "recipient_id": "fd488511-b1bc-0ef1-3d78-93361adbd5c2-C",
+      "name": "HAGENS INC",
+      "uei": "HUWLVL9ASM69",
+      "amount": 44694,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d3ecfd16-1528-8cf5-368b-fe0800ea11f3-C": {
+      "recipient_id": "d3ecfd16-1528-8cf5-368b-fe0800ea11f3-C",
+      "name": "PRO SHOT PRODUCTS INC",
+      "uei": "QBZDNSFQWKR4",
+      "amount": 44674,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "03083e05-b5a6-cc01-02c7-c1e290f85f76-C": {
+      "recipient_id": "03083e05-b5a6-cc01-02c7-c1e290f85f76-C",
+      "name": "L 4 ENTERPRISES, INC.",
+      "uei": "K58EPBSLD6Q1",
+      "amount": 44440,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "0af17b77-459e-27cb-7516-53aea46ea7c6-C": {
+      "recipient_id": "0af17b77-459e-27cb-7516-53aea46ea7c6-C",
+      "name": "HINES GLOBAL CORPORATION",
+      "uei": "RJ4YSENZNEF3",
+      "amount": 44076,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5a61c326-c413-3e64-ac7c-e0218bd9a60b-C": {
+      "recipient_id": "5a61c326-c413-3e64-ac7c-e0218bd9a60b-C",
+      "name": "BLADE RUNNER LLC",
+      "uei": "D2ZYVNDD28J5",
+      "amount": 44000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "38074028-4f9a-d02e-f41a-06288554a59f-C": {
+      "recipient_id": "38074028-4f9a-d02e-f41a-06288554a59f-C",
+      "name": "DELTA POWERSPORTS - FAIRBANKS LLC",
+      "uei": "SL3VYLWGDEX5",
+      "amount": 43858,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b554afbc-c09f-2f86-3ada-74461469cd45-C": {
+      "recipient_id": "b554afbc-c09f-2f86-3ada-74461469cd45-C",
+      "name": "SHELBYS GARDEN CENTER, LC",
+      "uei": "QZD3F6M8FYB5",
+      "amount": 43676,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "4a99dcd0-aae8-bd83-5048-5df062360f07-C": {
+      "recipient_id": "4a99dcd0-aae8-bd83-5048-5df062360f07-C",
+      "name": "EHMKE MANUFACTURING CO INC",
+      "uei": "ED1FUMLGV8J8",
+      "amount": 43495,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "9ab441f5-0557-15ff-e1bf-c38788b18d27-C": {
+      "recipient_id": "9ab441f5-0557-15ff-e1bf-c38788b18d27-C",
+      "name": "APPLIED LOGIC ELECTRONICS LLC",
+      "uei": "JEGKR6T7PBF6",
+      "amount": 43172,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b8351684-2ea2-4c86-edbc-8e67eb4d39d2-C": {
+      "recipient_id": "b8351684-2ea2-4c86-edbc-8e67eb4d39d2-C",
+      "name": "PARADISE AWNINGS CORPORATION",
+      "uei": "ZFNPMKQ2K1M8",
+      "amount": 43020,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5dd85510-d65a-fed0-7faa-4c7db25589d9-C": {
+      "recipient_id": "5dd85510-d65a-fed0-7faa-4c7db25589d9-C",
+      "name": "ARRIKAI LLC",
+      "uei": "K57VXTHZ2E79",
+      "amount": 42544,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d433bafa-40cd-0a8e-e421-ec8204add631-C": {
+      "recipient_id": "d433bafa-40cd-0a8e-e421-ec8204add631-C",
+      "name": "ADAMSON SOLUTIONS LLC",
+      "uei": "NVKGHUWEKNK4",
+      "amount": 42383,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "88b1e0a4-e78b-9c1a-c8c7-dcd6685eefb7-C": {
+      "recipient_id": "88b1e0a4-e78b-9c1a-c8c7-dcd6685eefb7-C",
+      "name": "DEVGROUP ONE LLC",
+      "uei": "DHQEJ1CTH5S8",
+      "amount": 42226,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "2c884670-6083-76dc-4079-b09b1562c6f9-C": {
+      "recipient_id": "2c884670-6083-76dc-4079-b09b1562c6f9-C",
+      "name": "HUMAN RESOURCES TECHNOLOGIES, INC.",
+      "uei": "GJ4HVG535VM9",
+      "amount": 42157,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "a129ab04-70b8-f30b-b148-82a2b8dc8768-C": {
+      "recipient_id": "a129ab04-70b8-f30b-b148-82a2b8dc8768-C",
+      "name": "AZTEC SERVICES, INC.",
+      "uei": "XRHKZ8KZTKN1",
+      "amount": 42000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "57bb7b92-2a44-1de4-ce43-04bf6fe478fe-C": {
+      "recipient_id": "57bb7b92-2a44-1de4-ce43-04bf6fe478fe-C",
+      "name": "DEBILL DENNIS",
+      "uei": "NZHNFMB5JRJ3",
+      "amount": 41892,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d8b0c693-80eb-a2b9-5ace-438e68c456f2-C": {
+      "recipient_id": "d8b0c693-80eb-a2b9-5ace-438e68c456f2-C",
+      "name": "H&C PRECISE LOGISTICS LLC",
+      "uei": "UA3WM4Z5ULM3",
+      "amount": 41888,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "79388c38-17be-4939-58fc-79c4f08a3d93-C": {
+      "recipient_id": "79388c38-17be-4939-58fc-79c4f08a3d93-C",
+      "name": "BURFORD ELECTRIC SERVICE INC",
+      "uei": "ELN9MC3YRUJ7",
+      "amount": 41863,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "590fe3ce-c1f9-4176-8b31-fbba59a3709a-C": {
+      "recipient_id": "590fe3ce-c1f9-4176-8b31-fbba59a3709a-C",
+      "name": "GRAND SLAM UNIVERSAL, LLC",
+      "uei": "DC61LRMD45E9",
+      "amount": 41018,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "80bf2483-c8b7-1ccb-86ea-7623baddc60f-C": {
+      "recipient_id": "80bf2483-c8b7-1ccb-86ea-7623baddc60f-C",
+      "name": "GALE CONSTRUCTION CO OF ILLINOIS INC",
+      "uei": "U7BGB381LJL7",
+      "amount": 40204,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "fba7ca97-dc29-4dcf-c5d8-d6db680527d0-C": {
+      "recipient_id": "fba7ca97-dc29-4dcf-c5d8-d6db680527d0-C",
+      "name": "STAGERIGHT CORP",
+      "uei": "L5KDAZ75FNS5",
+      "amount": 40180,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "67ca432b-be73-8b41-f47e-2a8e20af2b8b-C": {
+      "recipient_id": "67ca432b-be73-8b41-f47e-2a8e20af2b8b-C",
+      "name": "GLOBAL ACCESS SUPPLY INC",
+      "uei": "FR8SP6VMTZA7",
+      "amount": 40102,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "f620c8e8-9a96-cbee-238d-03248d8a14d3-C": {
+      "recipient_id": "f620c8e8-9a96-cbee-238d-03248d8a14d3-C",
+      "name": "SUN TURTLE, LLC",
+      "uei": "CFT5NBZXAM87",
+      "amount": 40013,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "3899f642-5c94-b99b-c63c-0930e8eced3b-C": {
+      "recipient_id": "3899f642-5c94-b99b-c63c-0930e8eced3b-C",
+      "name": "DRAKE CONSTRUCTION, INC.",
+      "uei": "QFN2F8LBR3D7",
+      "amount": 39650,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "ef9a8427-04d5-55f6-294a-4bd937daa302-C": {
+      "recipient_id": "ef9a8427-04d5-55f6-294a-4bd937daa302-C",
+      "name": "RICHEN MANAGEMENT LLC",
+      "uei": "QBY1P4PYKS97",
+      "amount": 39481,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b0a92c59-74c3-f7d4-bdd9-8430ee923923-C": {
+      "recipient_id": "b0a92c59-74c3-f7d4-bdd9-8430ee923923-C",
+      "name": "CSF TECHNOLOGIES INC.",
+      "uei": "NRCBR87E6E76",
+      "amount": 39480,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8b0f228e-00ee-8315-4a39-e29a78b8b4b5-C": {
+      "recipient_id": "8b0f228e-00ee-8315-4a39-e29a78b8b4b5-C",
+      "name": "EASTHILL CONSTRUCTION CORP",
+      "uei": "M9K9X5SRK6N9",
+      "amount": 39380,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5dc09914-ed1b-cbe8-0471-b802294cf143-C": {
+      "recipient_id": "5dc09914-ed1b-cbe8-0471-b802294cf143-C",
+      "name": "MARINE CONSTRUCTORS, INC.",
+      "uei": "CQ73WJFL7BF4",
+      "amount": 39139,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "1977a8b0-c48d-cce9-01d6-8ffb7e6eaf86-C": {
+      "recipient_id": "1977a8b0-c48d-cce9-01d6-8ffb7e6eaf86-C",
+      "name": "ROCKY MOUNTAIN AGGREGATES LLC",
+      "uei": "CY8DHBY6K515",
+      "amount": 39000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "adeadb74-d422-21ae-406f-00c7f868ea42-C": {
+      "recipient_id": "adeadb74-d422-21ae-406f-00c7f868ea42-C",
+      "name": "PACK POWER SERVICES, INC.",
+      "uei": "Y27KJKFFRKS2",
+      "amount": 38892,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8e03ae6d-0846-8040-c6c0-cde3617ecb0e-C": {
+      "recipient_id": "8e03ae6d-0846-8040-c6c0-cde3617ecb0e-C",
+      "name": "VETERANS WORLDWIDE SALES & SERVICES, LLC",
+      "uei": "V4VQDY42KC98",
+      "amount": 38846,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "0819097e-cf8c-76e3-e786-078fd93f4e45-C": {
+      "recipient_id": "0819097e-cf8c-76e3-e786-078fd93f4e45-C",
+      "name": "U.S. COATING SPECIALTIES AND SUPPLIES TWO, INC",
+      "uei": "NKV2FEWCLPX8",
+      "amount": 38813,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "7c89e44f-db7e-6b57-8f08-37ec713a89df-C": {
+      "recipient_id": "7c89e44f-db7e-6b57-8f08-37ec713a89df-C",
+      "name": "INTEGRATED AG SERVICES INC",
+      "uei": "SJPLAMTBK295",
+      "amount": 38552,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "84f978d4-f97b-601a-42a9-b21dd352aab4-C": {
+      "recipient_id": "84f978d4-f97b-601a-42a9-b21dd352aab4-C",
+      "name": "JACOB C TYNER",
+      "uei": "J7USGQ8MNWK7",
+      "amount": 38399,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "c34b16b1-4750-894e-f953-f12b55effeae-C": {
+      "recipient_id": "c34b16b1-4750-894e-f953-f12b55effeae-C",
+      "name": "ALLIANCE ROOF SOLUTIONS AND COATINGS LLC",
+      "uei": "L79AAXZJ1WT6",
+      "amount": 38146,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "1346d444-3795-164f-10c5-527d1a661231-C": {
+      "recipient_id": "1346d444-3795-164f-10c5-527d1a661231-C",
+      "name": "ON-TRACK EXCAVATION, INC.",
+      "uei": "NMBKCXM8PL75",
+      "amount": 38000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "2d61fb6b-5477-cb4b-cb89-bd218c4d553b-C": {
+      "recipient_id": "2d61fb6b-5477-cb4b-cb89-bd218c4d553b-C",
+      "name": "ELITE DESIGN NETWORKS LLC",
+      "uei": "YR7KKERHFCX4",
+      "amount": 37800,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "aec6e029-c1e5-4603-ded9-e3b40032ae3a-C": {
+      "recipient_id": "aec6e029-c1e5-4603-ded9-e3b40032ae3a-C",
+      "name": "IV SCIENTIFIC LLC",
+      "uei": "LN5AEANQQME3",
+      "amount": 37621,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "2803ed56-6d44-dea7-628d-95ce7b69f5a3-C": {
+      "recipient_id": "2803ed56-6d44-dea7-628d-95ce7b69f5a3-C",
+      "name": "ROWE, KENNETH",
+      "uei": "LHYTZ8MUE2B4",
+      "amount": 37468,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8d1581e1-2c9e-c303-a36d-e8df9adf0e2e-C": {
+      "recipient_id": "8d1581e1-2c9e-c303-a36d-e8df9adf0e2e-C",
+      "name": "MEC ENGINEERING & CONSTRUCTION LLC",
+      "uei": "NSCBGMYY66J6",
+      "amount": 37137,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "3459cc0f-157e-aa89-6ddb-7ee69e67aa62-C": {
+      "recipient_id": "3459cc0f-157e-aa89-6ddb-7ee69e67aa62-C",
+      "name": "MOAB CLEANING AND MAINTENANCE, LLC",
+      "uei": "MHHMNCWAFUB8",
+      "amount": 36875,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "cbc72fd6-cb0f-4c21-d8a7-34f0ef844053-C": {
+      "recipient_id": "cbc72fd6-cb0f-4c21-d8a7-34f0ef844053-C",
+      "name": "CALDWELL CORP",
+      "uei": "TL3MTFCLZMC6",
+      "amount": 36712,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "ba61367e-3e89-82b8-a741-f54f3e16be62-C": {
+      "recipient_id": "ba61367e-3e89-82b8-a741-f54f3e16be62-C",
+      "name": "JOHNSON BROTHERS WFS, LLC",
+      "uei": "WXTZT8GQE881",
+      "amount": 36644,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "43cf08e8-eb6c-2b83-1109-974a12d1190f-C": {
+      "recipient_id": "43cf08e8-eb6c-2b83-1109-974a12d1190f-C",
+      "name": "AUGUSTINE DIE & MOLD INC",
+      "uei": "N437ES5CENA6",
+      "amount": 36355,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "226b4c87-fc4a-5e35-b947-57349853f485-C": {
+      "recipient_id": "226b4c87-fc4a-5e35-b947-57349853f485-C",
+      "name": "ZOTIQUE TOWELS & SCRUBS LIMITED LIABILITY COMPANY",
+      "uei": "ZMFGBM5FSDX4",
+      "amount": 36132,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d5a3b879-7ad9-22ff-2159-29e2cd4e1125-C": {
+      "recipient_id": "d5a3b879-7ad9-22ff-2159-29e2cd4e1125-C",
+      "name": "JEZZI CORPORATION",
+      "uei": "N1LFT56BVAE8",
+      "amount": 36125,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "970110be-1e71-c2cf-2fb8-6b9902be61cd-C": {
+      "recipient_id": "970110be-1e71-c2cf-2fb8-6b9902be61cd-C",
+      "name": "ROCKY MOUNTAIN RECLAMATION LLC",
+      "uei": "QFWUH9TKDTD6",
+      "amount": 36038,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "9367cb8a-9c25-fe1f-be3a-77fcfa552d5a-C": {
+      "recipient_id": "9367cb8a-9c25-fe1f-be3a-77fcfa552d5a-C",
+      "name": "BONEAL, INCORPORATED",
+      "uei": "JG6BKZ69MLE1",
+      "amount": 36002,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "2b093aa2-18a0-8e56-cc87-1383867164f3-C": {
+      "recipient_id": "2b093aa2-18a0-8e56-cc87-1383867164f3-C",
+      "name": "THREE CITIES MANAGEMENT LLC",
+      "uei": "LJDFYEKKAW78",
+      "amount": 35501,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e9d32a73-d6eb-dc15-daa6-2dd9328185eb-C": {
+      "recipient_id": "e9d32a73-d6eb-dc15-daa6-2dd9328185eb-C",
+      "name": "S & J OWENS CO LLC",
+      "uei": "JQFGUN78RKR6",
+      "amount": 35474,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "4a27c989-83ea-2cea-5594-7f3d01ef3aa4-C": {
+      "recipient_id": "4a27c989-83ea-2cea-5594-7f3d01ef3aa4-C",
+      "name": "AGS DEVICES CO.",
+      "uei": "RAC2GT6YF2T4",
+      "amount": 35444,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "c50254f4-c09b-a79d-65d0-8eab584e8ee7-C": {
+      "recipient_id": "c50254f4-c09b-a79d-65d0-8eab584e8ee7-C",
+      "name": "FEBOCT GROUP LLC",
+      "uei": "GTGVTMPAPVC2",
+      "amount": 35040,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "9a72277b-b0ea-d900-3102-81b7c60aa957-C": {
+      "recipient_id": "9a72277b-b0ea-d900-3102-81b7c60aa957-C",
+      "name": "BENADE GROUP, INC. (THE)",
+      "uei": "KFK3PPJ8PYT3",
+      "amount": 34709,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5b39fb2b-22bd-175d-8774-1c675f5bbecd-C": {
+      "recipient_id": "5b39fb2b-22bd-175d-8774-1c675f5bbecd-C",
+      "name": "AE TENT, LLC",
+      "uei": "TG38EK4TJQ73",
+      "amount": 34576,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "40eb92ba-727e-b63d-f242-1a25af4d01b7-C": {
+      "recipient_id": "40eb92ba-727e-b63d-f242-1a25af4d01b7-C",
+      "name": "CHANNEL COMP, LLC",
+      "uei": "H5CHKV1UHTP3",
+      "amount": 34333,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "af5f0c80-4f71-77ee-fb68-c5073d788a3f-C": {
+      "recipient_id": "af5f0c80-4f71-77ee-fb68-c5073d788a3f-C",
+      "name": "SAN DIEGO LEATHER, INC",
+      "uei": "HERUJN6LH6G5",
+      "amount": 34330,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "231fa193-d041-25ba-e9c6-65801061139b-C": {
+      "recipient_id": "231fa193-d041-25ba-e9c6-65801061139b-C",
+      "name": "WKF (FRIEDMAN) ENTERPRISES, INC.",
+      "uei": "R3WEUUSJY7C6",
+      "amount": 34114,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8e7f8146-01bf-2c24-e99c-a1651fb6e810-C": {
+      "recipient_id": "8e7f8146-01bf-2c24-e99c-a1651fb6e810-C",
+      "name": "CARLOS SOSA LLC",
+      "uei": "VBN8DA5ZHSC7",
+      "amount": 34095,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "f68bd453-e7a4-2ee5-a238-a877e3a87d92-C": {
+      "recipient_id": "f68bd453-e7a4-2ee5-a238-a877e3a87d92-C",
+      "name": "DOCKS OF THE BAY LLC",
+      "uei": "GUDTRURDL2L1",
+      "amount": 34000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "17c4d994-cb26-3c3c-51dc-a584b18e1c22-C": {
+      "recipient_id": "17c4d994-cb26-3c3c-51dc-a584b18e1c22-C",
+      "name": "PROWORKS PROCUREMENT SERVICES LLC",
+      "uei": "KGR4CGK5UXC3",
+      "amount": 33759,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6633fc98-0a4b-469d-4eb8-20662ce9fcbd-C": {
+      "recipient_id": "6633fc98-0a4b-469d-4eb8-20662ce9fcbd-C",
+      "name": "APACHE HOMELANDS LLC",
+      "uei": "K92SRZZBL8C3",
+      "amount": 33043,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6f3bb740-b103-f8b3-f293-0dc3a05d42cc-C": {
+      "recipient_id": "6f3bb740-b103-f8b3-f293-0dc3a05d42cc-C",
+      "name": "J & A OCCUPATIONAL HEALTH AND SAFETY CONSULTING LLC",
+      "uei": "QG3TN557MEN7",
+      "amount": 32800,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "4a064926-5dcd-6d4d-f818-5d3136fc38e4-C": {
+      "recipient_id": "4a064926-5dcd-6d4d-f818-5d3136fc38e4-C",
+      "name": "SOURCEHUB LLC",
+      "uei": "SLBPZRJALKL9",
+      "amount": 32551,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e269590b-6935-813c-8436-78c8602cc54a-C": {
+      "recipient_id": "e269590b-6935-813c-8436-78c8602cc54a-C",
+      "name": "SIGN FACTORY PRINTING & OFFICE EQUIPMENT INC",
+      "uei": "MSG1M6Z8G3N7",
+      "amount": 32539,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6173e03f-5dfe-d0be-5131-f98b292e4f8d-C": {
+      "recipient_id": "6173e03f-5dfe-d0be-5131-f98b292e4f8d-C",
+      "name": "ABBOTT INDUSTRIES, INC",
+      "uei": "E8AASNB13TK8",
+      "amount": 32299,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "9491a398-b0a7-9f27-6e6b-a3149001c863-C": {
+      "recipient_id": "9491a398-b0a7-9f27-6e6b-a3149001c863-C",
+      "name": "R. H. CONTRACTING, INC.",
+      "uei": "DTKVELNRNBG7",
+      "amount": 32092,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "00dc4ca4-5a2b-d814-531f-e45562c74e9b-C": {
+      "recipient_id": "00dc4ca4-5a2b-d814-531f-e45562c74e9b-C",
+      "name": "PIONEER MOTOR BEARING COMPANY",
+      "uei": "TJLJNNB6DKM8",
+      "amount": 31905,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6c8d0a1c-5841-60f0-f4a2-1962c3a6f126-C": {
+      "recipient_id": "6c8d0a1c-5841-60f0-f4a2-1962c3a6f126-C",
+      "name": "A&M SCIENTIFIC SUPPLY LLC",
+      "uei": "DC29K22BUS68",
+      "amount": 31712,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "f79d4202-a6d2-a54c-7474-3ada6934d528-C": {
+      "recipient_id": "f79d4202-a6d2-a54c-7474-3ada6934d528-C",
+      "name": "DGS SERVICES INC.",
+      "uei": "XHYXJCLMZ5Q7",
+      "amount": 31695,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e20b582c-04c5-b618-ed1b-b2303f97f16c-C": {
+      "recipient_id": "e20b582c-04c5-b618-ed1b-b2303f97f16c-C",
+      "name": "W.W. WHITETAILS, L.L.C.",
+      "uei": "VPJTL3RAG4M4",
+      "amount": 31578,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "7b8b7c34-28a2-db40-211f-2c38832ff3af-C": {
+      "recipient_id": "7b8b7c34-28a2-db40-211f-2c38832ff3af-C",
+      "name": "ATSCOTT MFG, INC.",
+      "uei": "WHLMMHXB9C65",
+      "amount": 31350,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "db4c96d2-828a-6f97-8c0d-0de2090816bd-C": {
+      "recipient_id": "db4c96d2-828a-6f97-8c0d-0de2090816bd-C",
+      "name": "JODI E GREEN",
+      "uei": "MAVADQFN1ZE3",
+      "amount": 31000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "22d0f828-96cd-7498-a50d-11ece8239dcb-C": {
+      "recipient_id": "22d0f828-96cd-7498-a50d-11ece8239dcb-C",
+      "name": "GRIFFITH BUILDERS, INC.",
+      "uei": "D5PNNVYQKC94",
+      "amount": 30664,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "767bdacf-a3c1-0d12-7ee2-34d7caa0c269-C": {
+      "recipient_id": "767bdacf-a3c1-0d12-7ee2-34d7caa0c269-C",
+      "name": "ONEVUE CONSULTING LLC",
+      "uei": "Y7ZVVZXPTAV5",
+      "amount": 30268,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "03011dc8-c16f-cd2c-6a00-695b8aaf0b50-C": {
+      "recipient_id": "03011dc8-c16f-cd2c-6a00-695b8aaf0b50-C",
+      "name": "BIOLOGIC P & O LLC",
+      "uei": "M4UDK1NQPSC1",
+      "amount": 30157,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "dbd891af-9a88-5580-e07c-a1905e91f485-C": {
+      "recipient_id": "dbd891af-9a88-5580-e07c-a1905e91f485-C",
+      "name": "USLS INC",
+      "uei": "ESGBWE3W9KF8",
+      "amount": 30100,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "1628f463-f33e-c7c2-cc2f-50cea71f90ca-C": {
+      "recipient_id": "1628f463-f33e-c7c2-cc2f-50cea71f90ca-C",
+      "name": "TELLUS MATER INTERNATIONAL TRAINING AND ASSESSMENT COLLECTIVE LLC",
+      "uei": "T693A9EKLLF5",
+      "amount": 30000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "951e064d-a46e-a0dc-112b-afe7df6c9777-C": {
+      "recipient_id": "951e064d-a46e-a0dc-112b-afe7df6c9777-C",
+      "name": "THE MASSO GROUP LIMITED LIABILITY COMPANY",
+      "uei": "F624TN5413M3",
+      "amount": 30000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "92f058ae-564c-0b9e-1ce6-8de09eb92c24-C": {
+      "recipient_id": "92f058ae-564c-0b9e-1ce6-8de09eb92c24-C",
+      "name": "BIXBY ELECTRIC, INC",
+      "uei": "ENT9KNK6YP38",
+      "amount": 29996,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "524662e2-f85e-5e0d-7c90-2a78b7a13973-C": {
+      "recipient_id": "524662e2-f85e-5e0d-7c90-2a78b7a13973-C",
+      "name": "FRED WAHL MARINE CONSTRUCTION, INC.",
+      "uei": "RG7SDD32X9A9",
+      "amount": 29801,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b6005bee-5cac-2896-98ec-715e1976f4b4-C": {
+      "recipient_id": "b6005bee-5cac-2896-98ec-715e1976f4b4-C",
+      "name": "JERRY A JUNGWIRTH JR",
+      "uei": "CKWNQ1SGP2D5",
+      "amount": 29726,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "86b4dfd3-deac-13cb-6b5a-7c4465aeffae-C": {
+      "recipient_id": "86b4dfd3-deac-13cb-6b5a-7c4465aeffae-C",
+      "name": "NEW FLOORING HORIZONS LLC",
+      "uei": "XYEBFBVQENL5",
+      "amount": 29360,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b4b5fb2c-e186-25e0-8e25-5f60b2e56aa7-C": {
+      "recipient_id": "b4b5fb2c-e186-25e0-8e25-5f60b2e56aa7-C",
+      "name": "PARRA CONSULTING GROUP INC",
+      "uei": "LKMNVLDJ7JS5",
+      "amount": 29095,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "bd737d20-54ac-9a88-9f8e-18f13c46a4e2-C": {
+      "recipient_id": "bd737d20-54ac-9a88-9f8e-18f13c46a4e2-C",
+      "name": "HUBZONE DEPOT LLC",
+      "uei": "RJCYBJQL43D9",
+      "amount": 29001,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "1033ea0f-e138-d75b-1370-56fedd2060f1-C": {
+      "recipient_id": "1033ea0f-e138-d75b-1370-56fedd2060f1-C",
+      "name": "RIDGELINE RESOURCES LLC",
+      "uei": "RF16NH2B9MP8",
+      "amount": 28936,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8e666968-22ed-305b-0b1d-fe7aad727b29-C": {
+      "recipient_id": "8e666968-22ed-305b-0b1d-fe7aad727b29-C",
+      "name": "DOWNRANGE CONSTRUCTION LLC",
+      "uei": "VTFPVJJBMRE6",
+      "amount": 28880,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "3acc6608-7748-489e-86d9-adcdb7fa165f-C": {
+      "recipient_id": "3acc6608-7748-489e-86d9-adcdb7fa165f-C",
+      "name": "GCJ INC",
+      "uei": "V5B6HWYSAM48",
+      "amount": 28876,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b77542d7-1ebf-09ce-84b8-b7f424502659-C": {
+      "recipient_id": "b77542d7-1ebf-09ce-84b8-b7f424502659-C",
+      "name": "THE GRIFFITH LAW FIRM A PROFESSIONAL CORP",
+      "uei": "SPZADBT7V198",
+      "amount": 28500,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "ab05dde8-ab40-6b5d-b459-1dbf0d06e2e9-C": {
+      "recipient_id": "ab05dde8-ab40-6b5d-b459-1dbf0d06e2e9-C",
+      "name": "AMERICAN BUILDING COMFORT SERVICES, INC.",
+      "uei": "JGX5MU7XZXR8",
+      "amount": 28380,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "7bce1cdb-703e-4afd-2320-51c60e4a856a-C": {
+      "recipient_id": "7bce1cdb-703e-4afd-2320-51c60e4a856a-C",
+      "name": "THOMAS W RAFTERY INC",
+      "uei": "DPU7NDUTN573",
+      "amount": 28245,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "595955d9-d8b4-13a4-5ea4-13a55bf0c817-C": {
+      "recipient_id": "595955d9-d8b4-13a4-5ea4-13a55bf0c817-C",
+      "name": "ERECTOR SETS, INC.",
+      "uei": "M686CNRFNNB7",
+      "amount": 27707,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "dc5df45a-a1b0-c74e-995b-8692ff71ac68-C": {
+      "recipient_id": "dc5df45a-a1b0-c74e-995b-8692ff71ac68-C",
+      "name": "CENTRAL VALLEY OFFICE SUPPLY, LLC",
+      "uei": "FTBRMMZ8GX87",
+      "amount": 27423,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "bbeb3e75-6c12-f107-5c2e-5853a4ff241d-C": {
+      "recipient_id": "bbeb3e75-6c12-f107-5c2e-5853a4ff241d-C",
+      "name": "DATUMPOINT FACILITY PARTNERS, LLC",
+      "uei": "SH3LY6K61DE4",
+      "amount": 27416,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e322770c-c517-21fb-6b98-0d2edbbedea3-C": {
+      "recipient_id": "e322770c-c517-21fb-6b98-0d2edbbedea3-C",
+      "name": "GARAGE MIRANDA BODY SHOP INC.",
+      "uei": "H28XQ9WBWJX8",
+      "amount": 27402,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5f6b9615-a126-e94e-8e16-9ddb8a7af7bd-C": {
+      "recipient_id": "5f6b9615-a126-e94e-8e16-9ddb8a7af7bd-C",
+      "name": "ARROWHEAD TRUCK EQUIPMENT INC",
+      "uei": "LN3XL8PSRZF3",
+      "amount": 27353,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "cbee3e45-f938-a8f1-0144-45455048e592-C": {
+      "recipient_id": "cbee3e45-f938-a8f1-0144-45455048e592-C",
+      "name": "CE ENVIRONMENTAL CONSULTANTS LLC",
+      "uei": "YLSYDSK2DBC1",
+      "amount": 27130,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8799c9b8-64cf-4cac-8e45-7c87991d13f7-C": {
+      "recipient_id": "8799c9b8-64cf-4cac-8e45-7c87991d13f7-C",
+      "name": "CHEMICAL CONSULTANTS LLC",
+      "uei": "XT27JJM8VVE5",
+      "amount": 26918,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "178f60d7-a8b0-502a-5363-8b94605017b9-C": {
+      "recipient_id": "178f60d7-a8b0-502a-5363-8b94605017b9-C",
+      "name": "SOAR PARTNERS LLC",
+      "uei": "PPC1V3JNJHN3",
+      "amount": 26741,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "ab33404c-1978-9441-99bd-d34d7f14e35e-C": {
+      "recipient_id": "ab33404c-1978-9441-99bd-d34d7f14e35e-C",
+      "name": "MATTKO, LLC",
+      "uei": "JS8SXTFG7KP7",
+      "amount": 26720,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "204c3600-7fcf-1f29-6aeb-d84837378cea-C": {
+      "recipient_id": "204c3600-7fcf-1f29-6aeb-d84837378cea-C",
+      "name": "GREENLAW ELECTRIC LLC",
+      "uei": "UQX7FVYK5UE5",
+      "amount": 26183,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "4ee45b49-4dcb-0cf8-5f05-9a6db6c828e4-C": {
+      "recipient_id": "4ee45b49-4dcb-0cf8-5f05-9a6db6c828e4-C",
+      "name": "KLEIDOSTY PACIFIC LLC",
+      "uei": "CA3XGD4RRDJ8",
+      "amount": 26002,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "549d27f5-6d41-9673-5a5d-3e47717b9b59-C": {
+      "recipient_id": "549d27f5-6d41-9673-5a5d-3e47717b9b59-C",
+      "name": "LEATHERNECK PRECISION MACHINE AND FABRICATION, LLC",
+      "uei": "TSJNX6K47469",
+      "amount": 25999,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "eeb7a3e8-5718-c340-e218-4f237b1d32ff-C": {
+      "recipient_id": "eeb7a3e8-5718-c340-e218-4f237b1d32ff-C",
+      "name": "NIJSHA ENTERPRISE INC",
+      "uei": "VA8JJJ7DJLM6",
+      "amount": 25996,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "cc457e9f-9d23-062a-cf4e-0e0016327971-C": {
+      "recipient_id": "cc457e9f-9d23-062a-cf4e-0e0016327971-C",
+      "name": "SEL TRANSPORTATION LLC",
+      "uei": "SJRZR6J1EY27",
+      "amount": 25991,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "38bc0c71-dd20-b18f-0c23-2874563d34ff-C": {
+      "recipient_id": "38bc0c71-dd20-b18f-0c23-2874563d34ff-C",
+      "name": "SAWMILL SURPLUS LLC",
+      "uei": "VFRBPL4LPA96",
+      "amount": 25449,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "06d6a2cc-ba7e-0e64-c4c7-83ceb2d14436-C": {
+      "recipient_id": "06d6a2cc-ba7e-0e64-c4c7-83ceb2d14436-C",
+      "name": "SHOESTRING ENTERPRISES LLC",
+      "uei": "HNX8PWKXHSY5",
+      "amount": 25438,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "318575ec-8caa-89a8-d242-4b48f4fdd2f4-C": {
+      "recipient_id": "318575ec-8caa-89a8-d242-4b48f4fdd2f4-C",
+      "name": "2 PRIMOS CONSTRUCTION LLC",
+      "uei": "GLHVVM2JDFT8",
+      "amount": 25424,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e971dfb7-814d-81d2-64dd-e2c945ca888a-C": {
+      "recipient_id": "e971dfb7-814d-81d2-64dd-e2c945ca888a-C",
+      "name": "PHASE 1 PHITNESS LLC",
+      "uei": "TAFWV1L1JKN3",
+      "amount": 25397,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8e7bd640-596a-1754-c4e2-0a096d050807-C": {
+      "recipient_id": "8e7bd640-596a-1754-c4e2-0a096d050807-C",
+      "name": "LEAH M EASLEY",
+      "uei": "XUBFDJS8GGU1",
+      "amount": 25280,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "bcd2cad5-c148-7e77-dddd-9fc75cd5a634-C": {
+      "recipient_id": "bcd2cad5-c148-7e77-dddd-9fc75cd5a634-C",
+      "name": "NATIVE WASH LLC",
+      "uei": "VXT2LM3ARTY4",
+      "amount": 25200,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "9f4fffa2-8b15-63d0-ce9e-882711e9aa5c-C": {
+      "recipient_id": "9f4fffa2-8b15-63d0-ce9e-882711e9aa5c-C",
+      "name": "PLURAX LLC",
+      "uei": "LFMJD2M7WMC7",
+      "amount": 25065,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b7ac021a-e4f1-f95c-9671-da6182a5798c-C": {
+      "recipient_id": "b7ac021a-e4f1-f95c-9671-da6182a5798c-C",
+      "name": "GOVERNMENT SUPPLY SERVICES, LLC",
+      "uei": "DRYAJ43T8GT9",
+      "amount": 24900,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "80f7a47a-42dd-158d-02ad-bf20f4787ef3-C": {
+      "recipient_id": "80f7a47a-42dd-158d-02ad-bf20f4787ef3-C",
+      "name": "PIVOT MANUFACTURING, INC.",
+      "uei": "NJU9KQTPECM7",
+      "amount": 24580,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "1bdfd7ad-cc4a-47c7-c79c-54e3b8245f2d-C": {
+      "recipient_id": "1bdfd7ad-cc4a-47c7-c79c-54e3b8245f2d-C",
+      "name": "APS GLOBAL LLC",
+      "uei": "MM7NUQABWDE7",
+      "amount": 24095,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "de3eb70c-e2a1-e9a3-b8f6-1a55a28c0043-C": {
+      "recipient_id": "de3eb70c-e2a1-e9a3-b8f6-1a55a28c0043-C",
+      "name": "HOSTED RECORDS INC",
+      "uei": "NDZYNN6AV8H8",
+      "amount": 24024,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "97c6ed76-42ed-0726-d165-a0225ffe9f20-C": {
+      "recipient_id": "97c6ed76-42ed-0726-d165-a0225ffe9f20-C",
+      "name": "WE ARE TACTIQ, LLC",
+      "uei": "K2WNG43XA5L7",
+      "amount": 24000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "2bbfcef2-90a6-3f01-8802-1ffbeb1bfbd9-C": {
+      "recipient_id": "2bbfcef2-90a6-3f01-8802-1ffbeb1bfbd9-C",
+      "name": "ENVIRONMENTAL QUALITY LABORATORIES INC",
+      "uei": "MYHLFX1CNM34",
+      "amount": 23924,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d83b38d5-ab30-6382-780e-4f14b84b1fc4-C": {
+      "recipient_id": "d83b38d5-ab30-6382-780e-4f14b84b1fc4-C",
+      "name": "TIFFANY JORGE, INC.",
+      "uei": "W9VFPRMJG4M1",
+      "amount": 23588,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6b03f290-cdd2-2b41-54b8-0a82f666c429-C": {
+      "recipient_id": "6b03f290-cdd2-2b41-54b8-0a82f666c429-C",
+      "name": "R. LOPEZ DE AZUA & ASSOC, INC.",
+      "uei": "N19ZKCC4TE48",
+      "amount": 23570,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d23c9ac3-bf68-5f19-3a86-1145d328c02f-C": {
+      "recipient_id": "d23c9ac3-bf68-5f19-3a86-1145d328c02f-C",
+      "name": "GUARDIAN MOVING AND STORAGE CO., INC.",
+      "uei": "QH1KL4HN68G1",
+      "amount": 23500,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5a782a23-60b6-3d59-8f88-a1c339164a91-C": {
+      "recipient_id": "5a782a23-60b6-3d59-8f88-a1c339164a91-C",
+      "name": "BERKLEY ENVIRONMENTAL SERVICES, LLC",
+      "uei": "YVLYSFC2K446",
+      "amount": 22994,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6e70bad5-2187-4f20-5a16-c6e9da6b8256-C": {
+      "recipient_id": "6e70bad5-2187-4f20-5a16-c6e9da6b8256-C",
+      "name": "NOVA TERRA SOLUTIONS LLC",
+      "uei": "X71QKWK96DF1",
+      "amount": 22680,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "417f6d94-25dd-ecdc-209f-cfce8a77aa5b-C": {
+      "recipient_id": "417f6d94-25dd-ecdc-209f-cfce8a77aa5b-C",
+      "name": "HOLLON CONTRACTING, LLC",
+      "uei": "F7AVTSKG5AK8",
+      "amount": 22506,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "c67df5fe-6d06-a82a-0792-3d278b7d33c8-C": {
+      "recipient_id": "c67df5fe-6d06-a82a-0792-3d278b7d33c8-C",
+      "name": "AMERIINFOVETS INC",
+      "uei": "DR72K2SR8DS5",
+      "amount": 22471,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e737676a-61b4-b134-6e48-b510be0a727f-C": {
+      "recipient_id": "e737676a-61b4-b134-6e48-b510be0a727f-C",
+      "name": "TEXAS A-1 PEST CONTROL AND TERMITE CO INC",
+      "uei": "QJ9MNT86NCG1",
+      "amount": 22268,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "cb61d213-8722-58f8-d1ae-97a527a17adb-C": {
+      "recipient_id": "cb61d213-8722-58f8-d1ae-97a527a17adb-C",
+      "name": "WAYNE ROOFING AND SHEET METAL COMPANY",
+      "uei": "FNHEUNHTYKF9",
+      "amount": 22000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "7a85767f-5782-1547-693b-8700d567f862-C": {
+      "recipient_id": "7a85767f-5782-1547-693b-8700d567f862-C",
+      "name": "ISLAND CONTRACTORS, INC.",
+      "uei": "H11SH17F1JV3",
+      "amount": 21985,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "2296f42e-b0a2-3169-2933-37b42fae8ccf-C": {
+      "recipient_id": "2296f42e-b0a2-3169-2933-37b42fae8ccf-C",
+      "name": "CONSOLIDATED CONTRACTING SOLUTIONS, LLC",
+      "uei": "ZDZ4Z7G4LZM9",
+      "amount": 21940,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "dac48a56-bab7-e68e-e590-4cdb7d8449bf-C": {
+      "recipient_id": "dac48a56-bab7-e68e-e590-4cdb7d8449bf-C",
+      "name": "ANCHOR WIPING CLOTH, INC.",
+      "uei": "HSJHKXXSW9M7",
+      "amount": 21438,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5b0bc8b5-930c-e706-ca8e-8b6b1769aea9-C": {
+      "recipient_id": "5b0bc8b5-930c-e706-ca8e-8b6b1769aea9-C",
+      "name": "THE C3 GROUP INC",
+      "uei": "FE1KGUYFF2B1",
+      "amount": 21319,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "699d1e0c-799a-e7ba-787b-e97655beb232-C": {
+      "recipient_id": "699d1e0c-799a-e7ba-787b-e97655beb232-C",
+      "name": "MICHELE'S READY MIX, ROCK & RECYCLE, INC.",
+      "uei": "G9CHB7B2V7C6",
+      "amount": 21234,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d2873636-0804-48d6-b288-28c860e6f131-C": {
+      "recipient_id": "d2873636-0804-48d6-b288-28c860e6f131-C",
+      "name": "SCJM PARTNERS, LLC",
+      "uei": "LDR2RR4HYA75",
+      "amount": 21159,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "46c49f06-edb8-cf34-ce96-20e00e1ac6b4-C": {
+      "recipient_id": "46c49f06-edb8-cf34-ce96-20e00e1ac6b4-C",
+      "name": "KELLY JOHNSTON LLC",
+      "uei": "CHAGNWFCTHX8",
+      "amount": 21095,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "505ebc01-96d4-112c-84eb-33275b0e3717-C": {
+      "recipient_id": "505ebc01-96d4-112c-84eb-33275b0e3717-C",
+      "name": "M & A PAINTING & DRYWALL LLC",
+      "uei": "MPPNKZFUJ3W6",
+      "amount": 20900,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6f038e6f-a2c7-941d-14a0-7049eafa41e1-C": {
+      "recipient_id": "6f038e6f-a2c7-941d-14a0-7049eafa41e1-C",
+      "name": "STONEWALL CABLE, INC.",
+      "uei": "QAEKN49JTEM3",
+      "amount": 20820,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "575d745c-a6e2-3477-25f1-a29a3b502d53-C": {
+      "recipient_id": "575d745c-a6e2-3477-25f1-a29a3b502d53-C",
+      "name": "ONYX PROTECTIVE GROUP INC",
+      "uei": "NLSZLC69JGJ4",
+      "amount": 20599,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "79b92193-032a-01fa-a2c3-0d3bb63a0393-C": {
+      "recipient_id": "79b92193-032a-01fa-a2c3-0d3bb63a0393-C",
+      "name": "PATRIOT CONTRACTING L.L.C.",
+      "uei": "C577JUYXP322",
+      "amount": 20360,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e35c733f-cfca-ef5f-4548-d2e8625c0b03-C": {
+      "recipient_id": "e35c733f-cfca-ef5f-4548-d2e8625c0b03-C",
+      "name": "WASHINGTON LINDER",
+      "uei": "EJMEZ6MWGHS5",
+      "amount": 20300,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "03ed05cc-5945-d9a9-ab91-663fe958a345-C": {
+      "recipient_id": "03ed05cc-5945-d9a9-ab91-663fe958a345-C",
+      "name": "WISNER MACHINE WORKS LLC",
+      "uei": "GZ64CKHJLNL7",
+      "amount": 20250,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "bffedd40-7d22-ffa1-4d80-06b942ba4d2a-C": {
+      "recipient_id": "bffedd40-7d22-ffa1-4d80-06b942ba4d2a-C",
+      "name": "DITCHES UNLIMITED INC",
+      "uei": "HNUDG3XX9WK5",
+      "amount": 19800,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "84b6c70d-9847-6d6e-5b7f-939dd3ae8a9a-C": {
+      "recipient_id": "84b6c70d-9847-6d6e-5b7f-939dd3ae8a9a-C",
+      "name": "J. WRIGHT BUILDING CENTER, INC",
+      "uei": "KJMSF54LQLG6",
+      "amount": 19285,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "cc6bd218-7095-b32f-8e07-1b9803bb7010-C": {
+      "recipient_id": "cc6bd218-7095-b32f-8e07-1b9803bb7010-C",
+      "name": "RYTERSKI TRUCKING, INC.",
+      "uei": "HQU3DR182Y63",
+      "amount": 19250,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "bf111ced-e1e0-2d2c-5baf-d2ea8a9005ee-C": {
+      "recipient_id": "bf111ced-e1e0-2d2c-5baf-d2ea8a9005ee-C",
+      "name": "COPP INDUSTRIAL MANUFACTURING, INC.",
+      "uei": "DNLGVT67WPS5",
+      "amount": 19055,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8a9f268f-4264-b451-9cf8-142a9f52c907-C": {
+      "recipient_id": "8a9f268f-4264-b451-9cf8-142a9f52c907-C",
+      "name": "GLOBAL EXECUTIVE MANAGEMENT, INC.",
+      "uei": "ZWJEUGECU839",
+      "amount": 19027,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d59f03c8-075f-641e-76f1-9a7fbbe44775-C": {
+      "recipient_id": "d59f03c8-075f-641e-76f1-9a7fbbe44775-C",
+      "name": "STAINLESS FOODSERVICE EQUIPMENT MANUFACTURING INC",
+      "uei": "NNFDX9AD4K59",
+      "amount": 19000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "04dee4cb-930c-8f52-c54d-fa5dab669474-C": {
+      "recipient_id": "04dee4cb-930c-8f52-c54d-fa5dab669474-C",
+      "name": "SKY BEAR MEDIA LLC",
+      "uei": "T5J9RYXCMLD8",
+      "amount": 18876,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "064b9cc0-9ac9-4628-3d38-b829e502b0f2-C": {
+      "recipient_id": "064b9cc0-9ac9-4628-3d38-b829e502b0f2-C",
+      "name": "CARTER ENTERPRISE SOLUTIONS LLC",
+      "uei": "E51EJ74146T6",
+      "amount": 18754,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "85a3576b-0168-0cd7-600d-31296f328dc4-C": {
+      "recipient_id": "85a3576b-0168-0cd7-600d-31296f328dc4-C",
+      "name": "BLUE MARBLE MEDICAL, LLC",
+      "uei": "HGF4H5EZHH25",
+      "amount": 18670,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b90e4764-328f-3a6e-df28-21eca68fe700-C": {
+      "recipient_id": "b90e4764-328f-3a6e-df28-21eca68fe700-C",
+      "name": "GARCOM, INC.",
+      "uei": "YAKFHLKQB2Y6",
+      "amount": 18598,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "1dd7daf9-91dc-d8f6-ced5-d68d1097cefa-C": {
+      "recipient_id": "1dd7daf9-91dc-d8f6-ced5-d68d1097cefa-C",
+      "name": "L & L CONTRACTORS INC",
+      "uei": "T2G5KKTF3V75",
+      "amount": 18150,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8423888e-76bd-d882-e063-83e3538fb41b-C": {
+      "recipient_id": "8423888e-76bd-d882-e063-83e3538fb41b-C",
+      "name": "CLEAR CHOICE TECHNICAL SERVICES LLC",
+      "uei": "HMVBCD511X15",
+      "amount": 18075,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "81823509-842c-f2eb-922d-6f5a3f87970e-C": {
+      "recipient_id": "81823509-842c-f2eb-922d-6f5a3f87970e-C",
+      "name": "FSC SYSTEMS, LLC",
+      "uei": "HLTGFTMZBKG8",
+      "amount": 17985,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "cdd360af-83e4-dacd-f81c-317b96527a59-C": {
+      "recipient_id": "cdd360af-83e4-dacd-f81c-317b96527a59-C",
+      "name": "THE OFFICE SUPPLY COMPANY",
+      "uei": "JJX2C1HGMKN1",
+      "amount": 17803,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "86fd5a18-44a5-2f36-4320-0ddf53139d38-C": {
+      "recipient_id": "86fd5a18-44a5-2f36-4320-0ddf53139d38-C",
+      "name": "IMD LOGIC LLC",
+      "uei": "WEM7JNKHS2C5",
+      "amount": 17766,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "82e6e2a2-7dcb-8abb-e3f2-d2941559296b-C": {
+      "recipient_id": "82e6e2a2-7dcb-8abb-e3f2-d2941559296b-C",
+      "name": "SMITHS EPOXY COATINGS INC",
+      "uei": "K2YCG1WFRSA7",
+      "amount": 17700,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "65dfb963-0c8c-0cde-e65d-9ccb8468c788-C": {
+      "recipient_id": "65dfb963-0c8c-0cde-e65d-9ccb8468c788-C",
+      "name": "K & S HELICOPTERS, INC.",
+      "uei": "L6TSPQ5LPY83",
+      "amount": 17368,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e22ece08-0ddb-a301-c93f-4beb69c4509d-C": {
+      "recipient_id": "e22ece08-0ddb-a301-c93f-4beb69c4509d-C",
+      "name": "SPIRIT AMERICA CORP",
+      "uei": "WJFVKFC33X99",
+      "amount": 17169,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "afbb5de9-269f-fa0f-055b-5f523678fb60-C": {
+      "recipient_id": "afbb5de9-269f-fa0f-055b-5f523678fb60-C",
+      "name": "ENVIRO-TAB INC",
+      "uei": "JRKEMUY7E2F8",
+      "amount": 16626,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "406f770d-24a4-f11a-763f-48e0fd9d2865-C": {
+      "recipient_id": "406f770d-24a4-f11a-763f-48e0fd9d2865-C",
+      "name": "THREE O LLC",
+      "uei": "HXLML5VS8VK8",
+      "amount": 16435,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "82a58b1b-6133-d426-bd3e-5ca73c02740e-C": {
+      "recipient_id": "82a58b1b-6133-d426-bd3e-5ca73c02740e-C",
+      "name": "RUSH POINT RESOURCES LLC",
+      "uei": "W3UWRGJWKP55",
+      "amount": 16425,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "dee854f2-764d-fa8e-5caa-8494adb5bcb9-C": {
+      "recipient_id": "dee854f2-764d-fa8e-5caa-8494adb5bcb9-C",
+      "name": "J2 COMPANY LLC",
+      "uei": "WZ7MQ12ZU1X8",
+      "amount": 16297,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "ba8c6f93-9f48-3f31-81bc-83a1252dc2ae-C": {
+      "recipient_id": "ba8c6f93-9f48-3f31-81bc-83a1252dc2ae-C",
+      "name": "I5 DESIGN GROUP INC",
+      "uei": "KB52JW7KVBT5",
+      "amount": 16060,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "628a32b1-3363-e62f-1129-d9502acc1dd8-C": {
+      "recipient_id": "628a32b1-3363-e62f-1129-d9502acc1dd8-C",
+      "name": "WESTERN BRONZE INC",
+      "uei": "H2X6CQSJHQL4",
+      "amount": 15948,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "eee08f7f-62f5-470c-9521-0f13070afbf9-C": {
+      "recipient_id": "eee08f7f-62f5-470c-9521-0f13070afbf9-C",
+      "name": "AAMC SERVICES, INC.",
+      "uei": "NTDRWNWJHXL8",
+      "amount": 15146,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "04186c8b-1b63-686c-b22a-30559b8ec945-C": {
+      "recipient_id": "04186c8b-1b63-686c-b22a-30559b8ec945-C",
+      "name": "MAVERICKS ALIGNED",
+      "uei": "PNMAMGWFHZK4",
+      "amount": 15074,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8d4e1dbe-646f-782f-66ba-8a2ac1752eaf-C": {
+      "recipient_id": "8d4e1dbe-646f-782f-66ba-8a2ac1752eaf-C",
+      "name": "ION DESIGN LLC",
+      "uei": "P42KFGE9WLE5",
+      "amount": 15025,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "97f6c305-58e9-3772-fc1b-25bbc83544c7-C": {
+      "recipient_id": "97f6c305-58e9-3772-fc1b-25bbc83544c7-C",
+      "name": "ONE TOUCH BUILDING MAINTENANCE LLC",
+      "uei": "D85MCFGGUJ83",
+      "amount": 14994,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "65013176-c2c4-02a8-1237-02f955ee3358-C": {
+      "recipient_id": "65013176-c2c4-02a8-1237-02f955ee3358-C",
+      "name": "PACIFIC STAR CORPORATION",
+      "uei": "QULRXKMBD576",
+      "amount": 14974,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "db4a866d-468c-c33d-918e-5b9ddbb89c13-C": {
+      "recipient_id": "db4a866d-468c-c33d-918e-5b9ddbb89c13-C",
+      "name": "S & W SALES & SERVICE, LLC",
+      "uei": "PKFMJ6LNJBJ8",
+      "amount": 14960,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "aba15bf2-92a6-64a0-e223-3e34ad772136-C": {
+      "recipient_id": "aba15bf2-92a6-64a0-e223-3e34ad772136-C",
+      "name": "IAGI INC",
+      "uei": "K8EJND7BTMZ8",
+      "amount": 14578,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "fcef487c-00a9-fe6d-3047-7df1d3abeeb3-C": {
+      "recipient_id": "fcef487c-00a9-fe6d-3047-7df1d3abeeb3-C",
+      "name": "ARKANSAS LAMP MANUFACTURING CO",
+      "uei": "DBNXFLF19EG8",
+      "amount": 14552,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "92986b60-3ac2-81ad-53d3-7e0b5516bc27-C": {
+      "recipient_id": "92986b60-3ac2-81ad-53d3-7e0b5516bc27-C",
+      "name": "WISTOL SUPPLY, INC",
+      "uei": "XMJSAD9WM517",
+      "amount": 14350,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "a690d188-25f9-af3e-b4d1-d2f5a47962f3-C": {
+      "recipient_id": "a690d188-25f9-af3e-b4d1-d2f5a47962f3-C",
+      "name": "PERFORMANCE AUTOMATION SOLUTIONS, INC.",
+      "uei": "KK2LJJDWATF3",
+      "amount": 14328,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6ac7cd58-fd42-3b01-ed5d-2c04fb20767b-C": {
+      "recipient_id": "6ac7cd58-fd42-3b01-ed5d-2c04fb20767b-C",
+      "name": "ANOTHER SUPPLY COMPANY LLC",
+      "uei": "ENWCC9AAM3J1",
+      "amount": 14201,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "9357694a-9331-bfb9-4647-a56cc9c3a93b-C": {
+      "recipient_id": "9357694a-9331-bfb9-4647-a56cc9c3a93b-C",
+      "name": "IDENTITY ONE LLC",
+      "uei": "L3PRCNB2JEL1",
+      "amount": 14000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "43ec934b-3ba6-324f-2339-052458c9bc84-C": {
+      "recipient_id": "43ec934b-3ba6-324f-2339-052458c9bc84-C",
+      "name": "MIMIC MANUFACTURING, LLC",
+      "uei": "GGVRAWQQ4UY3",
+      "amount": 13798,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b6f32cb6-cd8d-6512-0380-e94e6fbadfc7-C": {
+      "recipient_id": "b6f32cb6-cd8d-6512-0380-e94e6fbadfc7-C",
+      "name": "SINGH GROUP, INC",
+      "uei": "FXA6KRM93MM5",
+      "amount": 13788,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "23693895-4fe8-27e5-f9dd-b494ce14e803-C": {
+      "recipient_id": "23693895-4fe8-27e5-f9dd-b494ce14e803-C",
+      "name": "J 3 CONTRACTING, LLC",
+      "uei": "RJQ3W2N23MK8",
+      "amount": 13750,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8d7b2cc0-9251-1f2d-2b34-401791396216-C": {
+      "recipient_id": "8d7b2cc0-9251-1f2d-2b34-401791396216-C",
+      "name": "MAINTENANCE SERVICES 360 LLC",
+      "uei": "VDTSDJS5Y7B7",
+      "amount": 13566,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6ef47242-0637-f777-0a5e-3cb3108851c6-C": {
+      "recipient_id": "6ef47242-0637-f777-0a5e-3cb3108851c6-C",
+      "name": "EXCEL GLOVES & SAFETY SUPPLIES INC",
+      "uei": "NJS8M83M1398",
+      "amount": 13559,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "a4843385-1248-aa7e-e6ea-6e6c74865d1d-C": {
+      "recipient_id": "a4843385-1248-aa7e-e6ea-6e6c74865d1d-C",
+      "name": "CHALLENGE DESIGN INNOVATIONS INC",
+      "uei": "KN8ZW789J9W4",
+      "amount": 13500,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "0b60b7d1-2549-d152-daab-1285274c9d83-C": {
+      "recipient_id": "0b60b7d1-2549-d152-daab-1285274c9d83-C",
+      "name": "ACCELERATED SOLUTIONS INC",
+      "uei": "HZLNXT8M1Q22",
+      "amount": 13292,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "53a1a5f9-0db3-e724-1a26-fff84924f548-C": {
+      "recipient_id": "53a1a5f9-0db3-e724-1a26-fff84924f548-C",
+      "name": "SUMMIT ENGINEERING, LLC",
+      "uei": "S8Z4CVK3CZ98",
+      "amount": 13206,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "811a1073-7b31-b15a-6df0-6f4f20fe6de4-C": {
+      "recipient_id": "811a1073-7b31-b15a-6df0-6f4f20fe6de4-C",
+      "name": "ELK CREEK CONTRACTING, INC",
+      "uei": "CHFTCFLJDAN5",
+      "amount": 13000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b4e26bc9-6cff-8738-e6cd-885b7d88348f-C": {
+      "recipient_id": "b4e26bc9-6cff-8738-e6cd-885b7d88348f-C",
+      "name": "ON TIME FREIGHT SOLUTIONS LLC",
+      "uei": "SKCGZVYUAL88",
+      "amount": 12757,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8ce0737c-90d7-8f10-8fc8-0ff21e5a8669-C": {
+      "recipient_id": "8ce0737c-90d7-8f10-8fc8-0ff21e5a8669-C",
+      "name": "ADVANCE TALENT SOLUTIONS INCORPORATED",
+      "uei": "K3KJD71JGQ93",
+      "amount": 12750,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d2b3e405-91ec-4109-84c2-3d679f8c1e9a-C": {
+      "recipient_id": "d2b3e405-91ec-4109-84c2-3d679f8c1e9a-C",
+      "name": "CM PROPERTIES OF NEW ORLEANS LLC",
+      "uei": "HYEAP3LM72S3",
+      "amount": 12688,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5777a47a-00f0-7ec7-1bdf-91bb52b776cf-C": {
+      "recipient_id": "5777a47a-00f0-7ec7-1bdf-91bb52b776cf-C",
+      "name": "BENSON CONSTRUCTION, INC.",
+      "uei": "VRFLHW3PKW43",
+      "amount": 12014,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5315bd27-1323-560b-d76a-e23d4728dbb7-C": {
+      "recipient_id": "5315bd27-1323-560b-d76a-e23d4728dbb7-C",
+      "name": "FIVE STAR OFFICE SUPPLY, L.L.C.",
+      "uei": "LAGUM2L8WJP6",
+      "amount": 11718,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5645b003-b661-e57a-58d5-5213ca12e4f5-C": {
+      "recipient_id": "5645b003-b661-e57a-58d5-5213ca12e4f5-C",
+      "name": "R. MCGHEE & ASSOCIATES PLLC",
+      "uei": "KHUTWDBN88L5",
+      "amount": 11628,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8e467f40-ed12-ceb9-a42b-f32aa15ffe2e-C": {
+      "recipient_id": "8e467f40-ed12-ceb9-a42b-f32aa15ffe2e-C",
+      "name": "FLORABAMA GEOSPATIAL SOLUTIONS, LLC",
+      "uei": "FE1KVS3Q5FX3",
+      "amount": 11592,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e95cb071-2b8d-faca-9517-0a186900918a-C": {
+      "recipient_id": "e95cb071-2b8d-faca-9517-0a186900918a-C",
+      "name": "ROSE GROUP INTERNATIONAL LLC",
+      "uei": "TJ51TKRFHJM6",
+      "amount": 11589,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "4329e29e-49b5-df87-c001-513a5a9feac7-C": {
+      "recipient_id": "4329e29e-49b5-df87-c001-513a5a9feac7-C",
+      "name": "TILT UP CONSTRUCTION, INC.",
+      "uei": "F8U5GNH314L6",
+      "amount": 11342,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "676f88b4-8b9f-09c1-b946-c1c52ca70e8f-C": {
+      "recipient_id": "676f88b4-8b9f-09c1-b946-c1c52ca70e8f-C",
+      "name": "VERSATILITY TECHNICAL SERVICES LLC",
+      "uei": "UV5ZBAHEM897",
+      "amount": 11050,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "34f760d5-2043-2328-bf51-c8222e915266-C": {
+      "recipient_id": "34f760d5-2043-2328-bf51-c8222e915266-C",
+      "name": "KASPER INDUSTRIES, INC",
+      "uei": "TGA6LVKSGJY5",
+      "amount": 11000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "858a0f79-a9f9-953d-7d29-514138a6c4a7-C": {
+      "recipient_id": "858a0f79-a9f9-953d-7d29-514138a6c4a7-C",
+      "name": "ARMICK, INC",
+      "uei": "M1L5JAH7NNB7",
+      "amount": 10935,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "85f893fb-208d-9a06-6da3-2c9cc15a87e5-C": {
+      "recipient_id": "85f893fb-208d-9a06-6da3-2c9cc15a87e5-C",
+      "name": "SOLUTIONS ARCHITECT GROUP INC",
+      "uei": "SCLKQ84UHL71",
+      "amount": 10916,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "414e21c4-e68f-4790-166f-4c32c3bc679b-C": {
+      "recipient_id": "414e21c4-e68f-4790-166f-4c32c3bc679b-C",
+      "name": "CANYON ELECTRIC COMPANY, INC.",
+      "uei": "M5B8M391KTD6",
+      "amount": 10913,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "478b19bb-2ca6-b027-2b82-f37c6c7d532e-C": {
+      "recipient_id": "478b19bb-2ca6-b027-2b82-f37c6c7d532e-C",
+      "name": "MASTER FILTER CORPORATION",
+      "uei": "VAGBE2D6KDG7",
+      "amount": 10897,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d7bef74d-1611-a8fd-ec9c-70668d28d63a-C": {
+      "recipient_id": "d7bef74d-1611-a8fd-ec9c-70668d28d63a-C",
+      "name": "KTL COMMUNICATIONS LLC",
+      "uei": "HHANSGF1ELX3",
+      "amount": 10754,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "c5293db5-c3fd-4de4-d742-03aed013e3b1-C": {
+      "recipient_id": "c5293db5-c3fd-4de4-d742-03aed013e3b1-C",
+      "name": "MERCURY PARTNERS USA, LLC",
+      "uei": "ENLFGEEA4119",
+      "amount": 10744,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "7be71a6a-f9b3-0d46-64fc-ea7bd47d74c4-C": {
+      "recipient_id": "7be71a6a-f9b3-0d46-64fc-ea7bd47d74c4-C",
+      "name": "MOTION TECHNOLOGY AND DEVELOPMENT, LLC",
+      "uei": "YNAFX96X4PK8",
+      "amount": 10571,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "4e7a432d-7000-2964-b309-ce0c4376510d-C": {
+      "recipient_id": "4e7a432d-7000-2964-b309-ce0c4376510d-C",
+      "name": "ARROWHEAD CONSULTING SOLUTIONS, LLC",
+      "uei": "DRQHJW7LAQJ8",
+      "amount": 10300,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "3a0a4730-dfb5-2bb3-e910-2f5350693dca-C": {
+      "recipient_id": "3a0a4730-dfb5-2bb3-e910-2f5350693dca-C",
+      "name": "LIBERTY PARTNERS INC",
+      "uei": "QZ7QML34N4J4",
+      "amount": 10250,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "47a14b3d-9383-8fac-ac05-08ff2853781e-C": {
+      "recipient_id": "47a14b3d-9383-8fac-ac05-08ff2853781e-C",
+      "name": "WHITE WATER ASSOCIATES INC",
+      "uei": "MVJVLQ194WP9",
+      "amount": 10116,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "ba1e22fa-2570-6a7b-93c6-91a3bb3f87d0-C": {
+      "recipient_id": "ba1e22fa-2570-6a7b-93c6-91a3bb3f87d0-C",
+      "name": "A WILLIAMS & SONS LLC",
+      "uei": "LUCPAALTMZK1",
+      "amount": 10100,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "cc16c3b7-58ab-5962-dd02-9a9f2996f074-C": {
+      "recipient_id": "cc16c3b7-58ab-5962-dd02-9a9f2996f074-C",
+      "name": "PALADIN TECH SOLUTIONS INC",
+      "uei": "N47NZ2G91MV3",
+      "amount": 10100,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "ea613649-3594-a607-b92d-26a3cefd0351-C": {
+      "recipient_id": "ea613649-3594-a607-b92d-26a3cefd0351-C",
+      "name": "COSMOS TECHNOLOGIES INC.",
+      "uei": "CH21QB8GENB4",
+      "amount": 10088,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "4bbc841e-7d07-41d9-0151-769d3f48b507-C": {
+      "recipient_id": "4bbc841e-7d07-41d9-0151-769d3f48b507-C",
+      "name": "BOUCHER LAURIE A",
+      "uei": "L9JSPXF271N3",
+      "amount": 9995,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "2ca54113-fd63-f15e-3c5c-78e34b0219e4-C": {
+      "recipient_id": "2ca54113-fd63-f15e-3c5c-78e34b0219e4-C",
+      "name": "IVEY'S PROFESSIONAL FLOOR CARE LLC",
+      "uei": "M4KBXLDM8F45",
+      "amount": 9952,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e40bf8b8-2ee2-7ced-455e-60b80ba8ea15-C": {
+      "recipient_id": "e40bf8b8-2ee2-7ced-455e-60b80ba8ea15-C",
+      "name": "RTJ INVESTMENTS, LLC",
+      "uei": "D3D8JMS5N3C3",
+      "amount": 9794,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "a0532267-8df4-28f8-e91f-a23c409f5a83-C": {
+      "recipient_id": "a0532267-8df4-28f8-e91f-a23c409f5a83-C",
+      "name": "GMACC SERVICES LLC",
+      "uei": "CVVWM96YNW46",
+      "amount": 9700,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "be282657-c472-b5c6-4c7d-a71ad8a2903d-C": {
+      "recipient_id": "be282657-c472-b5c6-4c7d-a71ad8a2903d-C",
+      "name": "J. SANCHEZ CONTRACTING, INC.",
+      "uei": "UVNKNYP6E4Q9",
+      "amount": 9570,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "aafee380-68fa-fdc9-a46c-0886b9d6b424-C": {
+      "recipient_id": "aafee380-68fa-fdc9-a46c-0886b9d6b424-C",
+      "name": "THE SETROC GROUP INC",
+      "uei": "ERNEC75EX143",
+      "amount": 9400,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5fec22dc-1c9c-b578-03de-580309678801-C": {
+      "recipient_id": "5fec22dc-1c9c-b578-03de-580309678801-C",
+      "name": "NORMANDEAU TRUCKING, INC",
+      "uei": "HG6UKR7H6AX9",
+      "amount": 9375,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "bffff108-3bfd-3403-a57c-12f0cf02c02f-C": {
+      "recipient_id": "bffff108-3bfd-3403-a57c-12f0cf02c02f-C",
+      "name": "NORTH WIND DYNAMICS, LLC",
+      "uei": "UJ19EK1M3DC3",
+      "amount": 9197,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "cebd67b5-f286-bacf-fcd2-b269e3aca124-C": {
+      "recipient_id": "cebd67b5-f286-bacf-fcd2-b269e3aca124-C",
+      "name": "EMPOWERMENT PARTNERS LLC",
+      "uei": "CGNJR1TM1ML5",
+      "amount": 9147,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "3a16e4e9-1c54-9ece-8773-4f8489d24f4e-C": {
+      "recipient_id": "3a16e4e9-1c54-9ece-8773-4f8489d24f4e-C",
+      "name": "WORLD CLASS SOLUTIONS INCORPORATED",
+      "uei": "HRN3DKK1YK52",
+      "amount": 9065,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "2275a207-f2de-eab4-a82f-28eaf6aafabb-C": {
+      "recipient_id": "2275a207-f2de-eab4-a82f-28eaf6aafabb-C",
+      "name": "PROJECT MANAGEMENT CORPORATION",
+      "uei": "X4ZBNBAGR7F1",
+      "amount": 8987,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "cf30d0ce-a412-8bd7-3722-3a16f3c5c571-C": {
+      "recipient_id": "cf30d0ce-a412-8bd7-3722-3a16f3c5c571-C",
+      "name": "NO KA OI TERMITE & PEST CONTROL GUAM INC",
+      "uei": "R72GMJJF1RL3",
+      "amount": 8600,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d2a2612d-d748-7f8d-b6b9-8cd1d9795313-C": {
+      "recipient_id": "d2a2612d-d748-7f8d-b6b9-8cd1d9795313-C",
+      "name": "ARSIEM CORP",
+      "uei": "ZTTNLDWGTQP1",
+      "amount": 8586,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "7bada3eb-f08f-0d1a-3625-cde93a518a5a-C": {
+      "recipient_id": "7bada3eb-f08f-0d1a-3625-cde93a518a5a-C",
+      "name": "PLATEAU ARCHAEOLOGICAL INVESTIGATIONS, LLC",
+      "uei": "HKTZW8UWV923",
+      "amount": 8555,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "673e53ff-ec69-2fb9-751d-49a7cd824ce0-C": {
+      "recipient_id": "673e53ff-ec69-2fb9-751d-49a7cd824ce0-C",
+      "name": "SMALL CONSTRUCTION GROUP, LLC",
+      "uei": "UQY6JNF3KHH1",
+      "amount": 8500,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "0dade1bd-f65d-167f-d30e-1b54c5e93a16-C": {
+      "recipient_id": "0dade1bd-f65d-167f-d30e-1b54c5e93a16-C",
+      "name": "STEELO CLEANING LLC",
+      "uei": "JW6MCE6U9RD6",
+      "amount": 8488,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "edde43ce-d29d-0d0e-ce37-4cfe4e8063e1-C": {
+      "recipient_id": "edde43ce-d29d-0d0e-ce37-4cfe4e8063e1-C",
+      "name": "THE VIKING CORPORATION",
+      "uei": "X7CBA1FGLV45",
+      "amount": 8360,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "0d63630f-26f6-8086-0746-d8443ceb24a0-C": {
+      "recipient_id": "0d63630f-26f6-8086-0746-d8443ceb24a0-C",
+      "name": "MARZILLI MACHINE CO",
+      "uei": "UJV3HKLYLJD6",
+      "amount": 8230,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "10471e62-1f72-19a4-ec8f-e3a3cd6d330d-C": {
+      "recipient_id": "10471e62-1f72-19a4-ec8f-e3a3cd6d330d-C",
+      "name": "EVELYN T BURNEY",
+      "uei": "VD4YNGSHWX48",
+      "amount": 8135,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b22a9a8e-7145-bc41-8312-423a4364d4f8-C": {
+      "recipient_id": "b22a9a8e-7145-bc41-8312-423a4364d4f8-C",
+      "name": "BIAH GROUP LLC",
+      "uei": "V9J9HEZV18C4",
+      "amount": 8040,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "5298b630-ad5c-3143-5e67-33ba2dcbf145-C": {
+      "recipient_id": "5298b630-ad5c-3143-5e67-33ba2dcbf145-C",
+      "name": "TULLAHOMA INDUSTRIES, LLC",
+      "uei": "TJ47F8WRAV75",
+      "amount": 7978,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "64a8dbaa-f96c-762f-8d34-8f5950ffa7ac-C": {
+      "recipient_id": "64a8dbaa-f96c-762f-8d34-8f5950ffa7ac-C",
+      "name": "ENDRIZZI CONTRACTING, INC.",
+      "uei": "QTFFBPL3G2L3",
+      "amount": 7500,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e332f5d8-5d27-4eb9-5fa3-deb45345c35a-C": {
+      "recipient_id": "e332f5d8-5d27-4eb9-5fa3-deb45345c35a-C",
+      "name": "CASTLETOP LOGISTICS LLC",
+      "uei": "XKF4TCSPEQK2",
+      "amount": 7400,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b52b4f9a-ba58-0545-a91f-8be481cb4baa-C": {
+      "recipient_id": "b52b4f9a-ba58-0545-a91f-8be481cb4baa-C",
+      "name": "RENAISSANCE MANAGEMENT GROUP INC",
+      "uei": "GMEBH7J6UB99",
+      "amount": 7200,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "a7634241-ab1e-a864-87b4-afc240e1dcbf-C": {
+      "recipient_id": "a7634241-ab1e-a864-87b4-afc240e1dcbf-C",
+      "name": "DGBB SOLUTIONS INC",
+      "uei": "PBTGJVJHQYK8",
+      "amount": 7073,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "af58ec16-cefb-661f-abc3-b869d9e31ea9-C": {
+      "recipient_id": "af58ec16-cefb-661f-abc3-b869d9e31ea9-C",
+      "name": "FARMER CONSTRUCTION L.L.C.",
+      "uei": "WDVSJAHKT9U9",
+      "amount": 7000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "56c622fb-af4c-f5f4-e20a-c2bb6f150048-C": {
+      "recipient_id": "56c622fb-af4c-f5f4-e20a-c2bb6f150048-C",
+      "name": "STRAITS HEATING & COOLING, INC",
+      "uei": "ZPA8JDEMJ2D4",
+      "amount": 6887,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "97caa377-ca91-836c-a4de-858de2fa677b-C": {
+      "recipient_id": "97caa377-ca91-836c-a4de-858de2fa677b-C",
+      "name": "JKM GENERAL CONTRACTORS LLC",
+      "uei": "ZCREAHEHRP74",
+      "amount": 6866,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8ecac2df-a7c0-5e1f-aa02-21a77c8d3d9d-C": {
+      "recipient_id": "8ecac2df-a7c0-5e1f-aa02-21a77c8d3d9d-C",
+      "name": "MDJ CONTRACTING, INC.",
+      "uei": "U228LT57E2N8",
+      "amount": 6684,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "175c283b-798f-eb8f-323d-a65d26a58cb1-C": {
+      "recipient_id": "175c283b-798f-eb8f-323d-a65d26a58cb1-C",
+      "name": "GUAM MEDICAL WASTE MANAGEMENT LLC",
+      "uei": "ZRLEGUE4Z793",
+      "amount": 6611,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "f033083d-56d8-c2bd-09d2-718302476d80-C": {
+      "recipient_id": "f033083d-56d8-c2bd-09d2-718302476d80-C",
+      "name": "FACEKAY LLC",
+      "uei": "ZJMWYLRCAFN7",
+      "amount": 6600,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "f765314a-2803-0a29-ff4c-1d5e6194358b-C": {
+      "recipient_id": "f765314a-2803-0a29-ff4c-1d5e6194358b-C",
+      "name": "KCJ DESIGN & CONSTRUCTION INC",
+      "uei": "SFNNGP5JY9E6",
+      "amount": 6590,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "109d1ab2-dfbf-d710-49e0-d2dd896d8404-C": {
+      "recipient_id": "109d1ab2-dfbf-d710-49e0-d2dd896d8404-C",
+      "name": "ACCU-AIRE MECHANICAL LLC",
+      "uei": "GC4XNEYAM1E7",
+      "amount": 6547,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "784bf8b6-f489-305f-7bcd-d70353e4680a-C": {
+      "recipient_id": "784bf8b6-f489-305f-7bcd-d70353e4680a-C",
+      "name": "COASTAL ECO CONSTRUCTION,INC.",
+      "uei": "N813VL1E86K6",
+      "amount": 6463,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "60a20231-4fa3-49f5-b16f-a3c07ce70013-C": {
+      "recipient_id": "60a20231-4fa3-49f5-b16f-a3c07ce70013-C",
+      "name": "COASTAL PLAIN VENTURES, LLC",
+      "uei": "J3T6KUYKE3J6",
+      "amount": 6320,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "e51c6d90-f5e5-5126-71e7-585b7daa5345-C": {
+      "recipient_id": "e51c6d90-f5e5-5126-71e7-585b7daa5345-C",
+      "name": "NORTHERN TURF MANAGEMENT",
+      "uei": "DHJHDLHMZPJ8",
+      "amount": 6000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "70c42232-a649-543c-c284-540018e3bcba-C": {
+      "recipient_id": "70c42232-a649-543c-c284-540018e3bcba-C",
+      "name": "NELSON INTELLIGENCE SOLUTIONS LLC",
+      "uei": "YE81KNQ4KLK1",
+      "amount": 5998,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "7e35da69-98c9-0901-8299-8f2146a72d4a-C": {
+      "recipient_id": "7e35da69-98c9-0901-8299-8f2146a72d4a-C",
+      "name": "CAPITAL ALLIANCE SOLUTIONS, INC.",
+      "uei": "NVWFEU5KMKZ2",
+      "amount": 5958,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "1e68e3f0-dd4a-c65e-d6a1-15767c7a98da-C": {
+      "recipient_id": "1e68e3f0-dd4a-c65e-d6a1-15767c7a98da-C",
+      "name": "MYRIAD GREEYN LLC",
+      "uei": "JY11S9ALMQU3",
+      "amount": 5911,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "503f2c8c-15d5-ad57-305a-0e699346b8f8-C": {
+      "recipient_id": "503f2c8c-15d5-ad57-305a-0e699346b8f8-C",
+      "name": "BORE TIDE CONSTRUCTION, LLC",
+      "uei": "LSVQF95U1B67",
+      "amount": 5600,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "784857ba-5465-a3d9-1222-523d415b6561-C": {
+      "recipient_id": "784857ba-5465-a3d9-1222-523d415b6561-C",
+      "name": "PROFESSIONAL CONSULTING TECHNOLOGIES, LLC",
+      "uei": "LYPFAFNL43U6",
+      "amount": 5578,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "bbd57189-7fc8-5454-af5c-6fbeaa2ecb7f-C": {
+      "recipient_id": "bbd57189-7fc8-5454-af5c-6fbeaa2ecb7f-C",
+      "name": "BARNBY SOLUTIONS LLC",
+      "uei": "RYPKPNEHN6G3",
+      "amount": 5400,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "500078ae-a24c-f6b2-a1be-b4d8242ac129-C": {
+      "recipient_id": "500078ae-a24c-f6b2-a1be-b4d8242ac129-C",
+      "name": "MACHINEWORKS MANUFACTURING",
+      "uei": "GDD9AARQM8D8",
+      "amount": 5240,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "91cc0065-6b0e-df50-46d9-70476cd722aa-C": {
+      "recipient_id": "91cc0065-6b0e-df50-46d9-70476cd722aa-C",
+      "name": "JREV ENTERPRISES LLC",
+      "uei": "LDF6QNTWFJN3",
+      "amount": 5174,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "bb54144c-e085-268a-acef-c420c801f9c1-C": {
+      "recipient_id": "bb54144c-e085-268a-acef-c420c801f9c1-C",
+      "name": "ADVANTAGE PAVING & EXCAVATING INC",
+      "uei": "NKDGHNJ6TQ48",
+      "amount": 5005,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "23015194-04c1-dc1f-2735-4130897efcae-C": {
+      "recipient_id": "23015194-04c1-dc1f-2735-4130897efcae-C",
+      "name": "PLENARY ENTERPRISES LLC",
+      "uei": "X3ZKY7SEHG36",
+      "amount": 5000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6a78ac55-8940-aa3f-3c00-9688a085abe5-C": {
+      "recipient_id": "6a78ac55-8940-aa3f-3c00-9688a085abe5-C",
+      "name": "MGS CONSTRUCTION SERVICES INC",
+      "uei": "QLM7JEFHLAJ6",
+      "amount": 5000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8f3281bd-8c02-9949-298a-b72731ce6521-C": {
+      "recipient_id": "8f3281bd-8c02-9949-298a-b72731ce6521-C",
+      "name": "CENTURY VAN LINES, INC",
+      "uei": "WFH5QQ7N1K91",
+      "amount": 5000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "adda4529-5bf4-fa08-e6bd-0582316d8853-C": {
+      "recipient_id": "adda4529-5bf4-fa08-e6bd-0582316d8853-C",
+      "name": "NORTHWEST BARRIERS LLC",
+      "uei": "YTDPXHLNW4V9",
+      "amount": 5000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "a580dc61-e096-e9c7-94fa-8d1ff3f21301-C": {
+      "recipient_id": "a580dc61-e096-e9c7-94fa-8d1ff3f21301-C",
+      "name": "A.O. INC",
+      "uei": "M4U4NJJKYM39",
+      "amount": 4940,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "0ee27b3a-c1a2-13fc-766c-fada528907f7-C": {
+      "recipient_id": "0ee27b3a-c1a2-13fc-766c-fada528907f7-C",
+      "name": "BLACKBIRD INDUSTRIES INC",
+      "uei": "DTYBRNB1EFM8",
+      "amount": 4900,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "4145d129-9df4-ad24-6780-b843af0f505c-C": {
+      "recipient_id": "4145d129-9df4-ad24-6780-b843af0f505c-C",
+      "name": "ALAMO GOVERNMENT SOLUTIONS (AGS) LLC",
+      "uei": "YR3XM8B2KFA6",
+      "amount": 4802,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "ee6caf04-05d4-81a4-985b-a684da957e69-C": {
+      "recipient_id": "ee6caf04-05d4-81a4-985b-a684da957e69-C",
+      "name": "J & J SPECIALTIES, LLC",
+      "uei": "MEGLVFPYQXM4",
+      "amount": 4700,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "cbcf0a14-ef58-0be6-e51a-6944387544ab-C": {
+      "recipient_id": "cbcf0a14-ef58-0be6-e51a-6944387544ab-C",
+      "name": "NET DIGITAL SOLUTIONS LLC",
+      "uei": "NRFHV2NL7JG4",
+      "amount": 4695,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8430a9b6-9550-894a-1f19-5e8e66fc7cde-C": {
+      "recipient_id": "8430a9b6-9550-894a-1f19-5e8e66fc7cde-C",
+      "name": "ONESIMUS DEFENSE LLC",
+      "uei": "VLCDULGFW4P7",
+      "amount": 4612,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "c1c9ce78-daad-d9a8-0e7c-35eb7b5d8037-C": {
+      "recipient_id": "c1c9ce78-daad-d9a8-0e7c-35eb7b5d8037-C",
+      "name": "FRASER SHIPYARDS LLC",
+      "uei": "CDNFXRN9K5E4",
+      "amount": 4503,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "6ab2fd60-ec10-f848-de13-42f0d8bbb5cb-C": {
+      "recipient_id": "6ab2fd60-ec10-f848-de13-42f0d8bbb5cb-C",
+      "name": "KELLEHER, HELMRICH & ASSOCIATES, INC.",
+      "uei": "PRHJJEYJZ461",
+      "amount": 4498,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "71921869-5cf4-bc23-d2bb-0a99d82c92fb-C": {
+      "recipient_id": "71921869-5cf4-bc23-d2bb-0a99d82c92fb-C",
+      "name": "ARC ENVIRONMENTAL, LLC",
+      "uei": "KJVXMEVW4XU3",
+      "amount": 4359,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "15d8fe3f-a491-dadf-8ef1-e422200a0d71-C": {
+      "recipient_id": "15d8fe3f-a491-dadf-8ef1-e422200a0d71-C",
+      "name": "KING-BRYANT INC",
+      "uei": "RHD7RL3773K9",
+      "amount": 4349,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "76a56319-2d7f-52e8-fd64-817ed2e4ae00-C": {
+      "recipient_id": "76a56319-2d7f-52e8-fd64-817ed2e4ae00-C",
+      "name": "GLOBAL LOGISTICS PROVIDERS ST. THOMAS, LLC",
+      "uei": "TEC6H5HJPEP9",
+      "amount": 4300,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "8061ad7f-370c-109c-bc03-3e608b8a0e33-C": {
+      "recipient_id": "8061ad7f-370c-109c-bc03-3e608b8a0e33-C",
+      "name": "LILLEY INTERNATIONAL INC",
+      "uei": "M6ZCLESZK4F9",
+      "amount": 4235,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "b4fd550e-2850-21b4-da96-c9f549dcbf79-C": {
+      "recipient_id": "b4fd550e-2850-21b4-da96-c9f549dcbf79-C",
+      "name": "THE ARG GROUP LLC",
+      "uei": "Q4X1BXRJJQS9",
+      "amount": 4205,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "d44edc3c-1754-cd6f-d78e-b2ae64b000dc-C": {
+      "recipient_id": "d44edc3c-1754-cd6f-d78e-b2ae64b000dc-C",
+      "name": "UNICARE BUILDING MAINTENANCE, INC",
+      "uei": "GHXRMYW4EBH5",
+      "amount": 4139,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "766e2396-097d-2fc0-8467-d67f05451eda-C": {
+      "recipient_id": "766e2396-097d-2fc0-8467-d67f05451eda-C",
+      "name": "NORTHERN INDUSTRIAL TRAINING, LLC",
+      "uei": "XGPZD8TFFFT8",
+      "amount": 4000,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "72bfc0ad-9941-3bc2-8d69-fbd7dc0d6643-C": {
+      "recipient_id": "72bfc0ad-9941-3bc2-8d69-fbd7dc0d6643-C",
+      "name": "JENKINS CONSTRUCTION INC",
+      "uei": "NY58EFW23HP9",
+      "amount": 3741,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
+    },
+    "4226ab4d-df57-3ce3-669f-93053bbf1949-C": {
+      "recipient_id": "4226ab4d-df57-3ce3-669f-93053bbf1949-C",
+      "name": "SEAJAY ENVIRONMENTAL LLC",
+      "uei": "SD92UNFSQK64",
+      "amount": 3711,
+      "tags": [
+        "hubzone",
+        "small"
+      ]
     }
   },
   "streams": {
@@ -130949,6 +133823,6 @@
     "service_disabled_veteran_owned_business": 30,
     "women_owned_small_business": 30,
     "hubzone_firm": 0,
-    "hubzone": 24
+    "hubzone": 27
   }
 }
