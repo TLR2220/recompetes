@@ -32,7 +32,7 @@
       "recipient_id": "b54de748-ee64-a1e6-546e-e7007b054797-C",
       "name": "MCKESSON CORPORATION",
       "uei": "S1RUKWWRYFL6",
-      "amount": 35839489548,
+      "amount": 35839778781,
       "tags": []
     },
     "cce9df51-3950-87f4-0b34-4353d5a08f32-C": {
@@ -60,7 +60,7 @@
       "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C",
       "name": "BOOZ ALLEN HAMILTON INC",
       "uei": "JCBMLGPE6Z71",
-      "amount": 20655549163,
+      "amount": 20661129418,
       "tags": [
         "small"
       ]
@@ -76,7 +76,7 @@
       "recipient_id": "edc402f7-abac-eafe-2aae-3fdcd8d1bb8a-C",
       "name": "AMERISOURCEBERGEN DRUG CORP",
       "uei": "KABZK8W6PQT3",
-      "amount": 21006375766,
+      "amount": 21006375827,
       "tags": []
     },
     "b52d549e-73f7-a818-8c63-4a75904c9df5-C": {
@@ -97,7 +97,7 @@
       "recipient_id": "9c708c7c-f339-5fc8-0455-a5aaea1d2da5-C",
       "name": "ATLANTIC DIVING SUPPLY, INC.",
       "uei": "GJMSFBCNMSK3",
-      "amount": 17156274520,
+      "amount": 17156601546,
       "tags": [
         "small"
       ]
@@ -106,7 +106,7 @@
       "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
       "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
       "uei": "SMNWM6HN79X5",
-      "amount": 14821208715,
+      "amount": 14844903656,
       "tags": []
     },
     "fa0b2d2c-6660-adbe-e0ea-4035b15e4cbd-C": {
@@ -120,14 +120,14 @@
       "recipient_id": "d64537c9-5482-dd40-cdd4-5cf07b66329d-C",
       "name": "SIKORSKY AIRCRAFT CORPORATION",
       "uei": "UTJWTSLMFNG4",
-      "amount": 13521543061,
+      "amount": 13521874411,
       "tags": []
     },
     "20af0683-f17d-1f8f-38ee-2f11bd124559-C": {
       "recipient_id": "20af0683-f17d-1f8f-38ee-2f11bd124559-C",
       "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
       "uei": "MMLKPW9JLX64",
-      "amount": 13292635999,
+      "amount": 13298105195,
       "tags": []
     },
     "1eb5d9d6-aabf-3228-e6ab-79cf9729c9d7-C": {
@@ -141,7 +141,7 @@
       "recipient_id": "fe5366b4-84c8-12ff-126f-f123de29819c-C",
       "name": "AMENTUM SERVICES, INC.",
       "uei": "QEMLRQA7PLG4",
-      "amount": 11938277695,
+      "amount": 12848479121,
       "tags": []
     },
     "27de0316-220e-8297-411f-f99b6f60443a-C": {
@@ -155,7 +155,7 @@
       "recipient_id": "99938bc0-e262-06ff-9f94-386fd3da88dc-C",
       "name": "GENERAL DYNAMICS LAND SYSTEMS INC.",
       "uei": "HAWKSQF848W7",
-      "amount": 11521651279,
+      "amount": 11521327543,
       "tags": []
     },
     "dde47d6b-a165-dbed-d5bd-a6e55ca6e591-C": {
@@ -169,7 +169,7 @@
       "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
       "name": "ACCENTURE FEDERAL SERVICES LLC",
       "uei": "C47BNA8GM833",
-      "amount": 11220461407,
+      "amount": 11225249842,
       "tags": []
     },
     "6d990129-9566-ff86-e9ae-7c6eeef1df7c-C": {
@@ -214,7 +214,7 @@
       "recipient_id": "5ddb264f-234b-872c-2571-4731fde123c6-C",
       "name": "LEIDOS, INC.",
       "uei": "UE9QJD4KK1L6",
-      "amount": 9661856363,
+      "amount": 9664301493,
       "tags": []
     },
     "8a3a5525-3218-a488-db0e-4823241ceb90-C": {
@@ -277,7 +277,7 @@
       "recipient_id": "695d5739-ecc3-8484-ba2b-f9c8b4652a4a-C",
       "name": "LOCKHEED MARTIN CORPORATION",
       "uei": "H7PNSVNN5827",
-      "amount": 14437333732,
+      "amount": 14476045151,
       "tags": []
     },
     "d7df489c-5a15-3e1b-e7fa-0e93eb94a166-C": {
@@ -333,14 +333,14 @@
       "recipient_id": "6e76fa33-2d96-c636-941c-bca1997db076-C",
       "name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
       "uei": "YC1YP79BFD19",
-      "amount": 6917841836,
+      "amount": 6929569400,
       "tags": []
     },
     "4eae43e5-e1f1-0e77-b2fe-09a12a9a552c-C": {
       "recipient_id": "4eae43e5-e1f1-0e77-b2fe-09a12a9a552c-C",
       "name": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
       "uei": "C1HBCJ9RMBV3",
-      "amount": 6955348250,
+      "amount": 6955464250,
       "tags": []
     },
     "7e9ba6ab-3f37-4abd-4708-bdeecb64ea02-C": {
@@ -361,7 +361,7 @@
       "recipient_id": "4e74aeb5-dd21-20a7-63bd-e9f934d69583-C",
       "name": "CARAHSOFT TECHNOLOGY CORP",
       "uei": "DT8KJHZXVJH5",
-      "amount": 6741641168,
+      "amount": 6742264998,
       "tags": []
     },
     "9e9725ba-e023-684e-6d7f-f9de4201578f-C": {
@@ -382,7 +382,7 @@
       "recipient_id": "66092799-9c72-fde6-e008-9d381191aed2-C",
       "name": "GENERAL ELECTRIC COMPANY",
       "uei": "E3HYKKLT5ZT1",
-      "amount": 6669956828,
+      "amount": 6669996091,
       "tags": []
     },
     "cbd00b80-79b9-687c-5847-be4d1bf8750e-C": {
@@ -403,7 +403,7 @@
       "recipient_id": "5c99e12d-99a6-52a3-d019-34a3855a6ed7-C",
       "name": "OSHKOSH DEFENSE LLC",
       "uei": "ZMXAHH8M8VL8",
-      "amount": 6251502827,
+      "amount": 6249166597,
       "tags": []
     },
     "8a7abf83-bb31-a229-bb3a-31eb356988eb-C": {
@@ -452,7 +452,7 @@
       "recipient_id": "241d908a-e5e9-f275-b625-6b1f76859002-C",
       "name": "THE BOEING COMPANY",
       "uei": "MF2LE5RK6L84",
-      "amount": 5539068014,
+      "amount": 5539059511,
       "tags": []
     },
     "3612de0a-9635-3846-a5a1-7f555fba52df-C": {
@@ -568,14 +568,14 @@
       "recipient_id": "3632dc26-45b8-9d0e-1128-63e866708c8f-C",
       "name": "THE BOEING COMPANY",
       "uei": "SML4NN2CT556",
-      "amount": 4413731313,
+      "amount": 4581797313,
       "tags": []
     },
     "3903ae3c-2661-60bb-cdd3-1f26ad214167-C": {
       "recipient_id": "3903ae3c-2661-60bb-cdd3-1f26ad214167-C",
       "name": "THE MITRE CORPORATION",
       "uei": "DMHDNDCPWUD1",
-      "amount": 4388417711,
+      "amount": 4388410972,
       "tags": []
     },
     "00129762-bb69-300b-a2fb-ff1b071b1e42-C": {
@@ -624,7 +624,7 @@
       "recipient_id": "d86df7af-f6c1-a07a-ccc4-ec74331bafc5-C",
       "name": "CGI FEDERAL INC.",
       "uei": "TRKEP1HEBNS5",
-      "amount": 3999274511,
+      "amount": 3998235769,
       "tags": []
     },
     "9232b26d-789d-bdd2-5a6d-28714f1dfa2c-C": {
@@ -645,7 +645,7 @@
       "recipient_id": "6cbea0a9-b56a-1fd8-3dee-e808ea373a4b-C",
       "name": "THE AEROSPACE CORPORATION",
       "uei": "YA8LJBJCND19",
-      "amount": 3868358978,
+      "amount": 3869104025,
       "tags": []
     },
     "2e141abe-fe8f-7ddc-e6a3-8bb2165836be-C": {
@@ -687,7 +687,7 @@
       "recipient_id": "9e88e310-e87a-d26a-2ddb-dd18f27b49a5-C",
       "name": "STONEX FINANCIAL LTD",
       "uei": "ZRGFMMN3RXV8",
-      "amount": 3606197829,
+      "amount": 3629376778,
       "tags": []
     },
     "6a7d8bd5-7ff0-a23d-26fe-cef66843cff8-C": {
@@ -857,7 +857,7 @@
       "recipient_id": "dbceb126-f729-60e7-d55a-ba235f519653-C",
       "name": "THUNDERCAT TECHNOLOGY, LLC",
       "uei": "UER4AJLUB8D5",
-      "amount": 3121285257,
+      "amount": 3121631451,
       "tags": [
         "sdvosb",
         "small"
@@ -881,7 +881,7 @@
       "recipient_id": "625ff1da-e9a2-cbdc-c8b3-fdd521fd1efc-C",
       "name": "MINBURN TECHNOLOGY GROUP, LLC",
       "uei": "WN8JFVZTBCA5",
-      "amount": 3039155244,
+      "amount": 3039219341,
       "tags": [
         "sdvosb",
         "small"
@@ -891,7 +891,7 @@
       "recipient_id": "3792ca7f-d5d2-d89c-872b-8c64e4e6390e-C",
       "name": "FCN, INC.",
       "uei": "JEANDJTZ8HJ3",
-      "amount": 3062727041,
+      "amount": 3063617696,
       "tags": [
         "wosb",
         "small"
@@ -936,7 +936,7 @@
       "recipient_id": "2a4d3db7-e268-7b36-3610-c75337f0b7e1-C",
       "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
       "uei": "H1KHJPJH9R51",
-      "amount": 2845943454,
+      "amount": 2846193767,
       "tags": [
         "sdvosb",
         "small"
@@ -1048,7 +1048,7 @@
       "recipient_id": "f1addd3f-8f09-bd87-cec8-f143401629ba-C",
       "name": "NOBLE SUPPLY & LOGISTICS, LLC",
       "uei": "YLE5AAYNVPK6",
-      "amount": 2567538707,
+      "amount": 2567497834,
       "tags": [
         "small"
       ]
@@ -1081,7 +1081,7 @@
       "recipient_id": "d46ad2a7-ed19-9535-4f24-787705845610-C",
       "name": "V3GATE, LLC",
       "uei": "J4KHM5JY79E3",
-      "amount": 2573205707,
+      "amount": 2573215307,
       "tags": [
         "sdvosb",
         "small"
@@ -1273,7 +1273,7 @@
       "recipient_id": "038feb1d-f65f-cb60-0833-9e70db12d7b7-C",
       "name": "SUPPLYCORE LLC",
       "uei": "HTYJC5P9ZMH5",
-      "amount": 2133379844,
+      "amount": 2150794522,
       "tags": [
         "small"
       ]
@@ -1506,7 +1506,7 @@
       "recipient_id": "e0f8746a-9a3b-810a-257a-cae2d63868da-C",
       "name": "NEW TECH SOLUTIONS, INC.",
       "uei": "XK11LLUL61A7",
-      "amount": 1498998635,
+      "amount": 1499153393,
       "tags": [
         "8a",
         "small"
@@ -2205,7 +2205,7 @@
       "recipient_id": "70cfcc5e-6463-439c-995c-5d2e7305f4ac-C",
       "name": "FLEET VEHICLE SOURCE INC",
       "uei": "CGAKREGGN9J3",
-      "amount": 1121686030,
+      "amount": 1123606651,
       "tags": [
         "sdvosb",
         "small"
@@ -2257,7 +2257,7 @@
       "recipient_id": "99253b24-712b-034b-e1a4-77c8e86b4b5b-C",
       "name": "COUNTERTRADE PRODUCTS, INC.",
       "uei": "CN4KSKX2UQY5",
-      "amount": 1126262942,
+      "amount": 1126409898,
       "tags": [
         "wosb",
         "small"
@@ -2763,7 +2763,7 @@
       "recipient_id": "4fe1a364-ca0f-b20c-0ee2-8e08689e4b66-C",
       "name": "AKIMA FACILITIES OPERATIONS LLC",
       "uei": "K218AKKG7SH6",
-      "amount": 844124648,
+      "amount": 844128979,
       "tags": [
         "8a",
         "small"
@@ -2901,7 +2901,7 @@
       "recipient_id": "1d2b86ed-22ef-ab63-ef2c-787925497c54-C",
       "name": "BLUE TECH INC.",
       "uei": "MDC5LDZKQAM4",
-      "amount": 839107681,
+      "amount": 839115753,
       "tags": [
         "wosb",
         "hubzone",
@@ -2926,7 +2926,7 @@
       "recipient_id": "456a17c9-3bd9-f107-77ee-816e474d173e-C",
       "name": "STERLING COMPUTERS CORPORATION",
       "uei": "YZTLALWM4UC7",
-      "amount": 809409741,
+      "amount": 809403672,
       "tags": [
         "wosb",
         "hubzone",
@@ -3001,7 +3001,7 @@
       "recipient_id": "72ca0d6d-bfb3-664d-fa88-47cacc8687d3-C",
       "name": "ADVANCED COMPUTER CONCEPTS, INC.",
       "uei": "CGE8ABMZLZN9",
-      "amount": 812955952,
+      "amount": 812970893,
       "tags": [
         "wosb",
         "small"
@@ -3218,7 +3218,7 @@
       "recipient_id": "2f9b400e-dc80-c49f-f49b-d0f639359e45-C",
       "name": "METGREEN SOLUTIONS INC",
       "uei": "J4TDZHLCUGW3",
-      "amount": 713564880,
+      "amount": 713602400,
       "tags": [
         "sdvosb",
         "small"
@@ -3305,7 +3305,7 @@
       "recipient_id": "0eac385c-8f65-cdfa-5f38-e31678aede60-C",
       "name": "GOVCIO, LLC",
       "uei": "D84JK2RNL7V4",
-      "amount": 251005080,
+      "amount": 252325080,
       "tags": [
         "sdvosb",
         "small"
@@ -3437,7 +3437,7 @@
       "recipient_id": "decd8e4d-0c57-0c5c-0a05-c76dce02e356-C",
       "name": "COLOSSAL CONTRACTING LLC",
       "uei": "F4M9NB1HD785",
-      "amount": 659367862,
+      "amount": 659388337,
       "tags": [
         "sdvosb",
         "small"
@@ -3463,7 +3463,7 @@
       "recipient_id": "032a0d60-c2bc-9e9b-abe5-d6e488d48084-C",
       "name": "SOFTRAMS LLC",
       "uei": "P4X8JNU7TMQ7",
-      "amount": 620008000,
+      "amount": 620474651,
       "tags": [
         "8a",
         "hubzone",
@@ -3525,7 +3525,7 @@
       "recipient_id": "a4ce814d-f601-2150-98bf-6f203db0ea2f-C",
       "name": "GOVSMART, INC.",
       "uei": "DJACUETFQUL8",
-      "amount": 642004815,
+      "amount": 642334624,
       "tags": [
         "8a",
         "hubzone",
@@ -3545,7 +3545,7 @@
       "recipient_id": "d55dabdb-0c89-b6e8-e4f5-5817d2be7b63-C",
       "name": "ALVAREZ LLC",
       "uei": "Y928UVG75CT6",
-      "amount": 314659422,
+      "amount": 315053203,
       "tags": [
         "sdvosb",
         "hubzone",
@@ -3627,7 +3627,7 @@
       "recipient_id": "2a71ed51-39c8-082f-31a0-f31d55a0a651-C",
       "name": "SOFTWARE INFORMATION RESOURCE CORP.",
       "uei": "EJJMMJHYDFH6",
-      "amount": 629509819,
+      "amount": 629659781,
       "tags": [
         "wosb",
         "hubzone",
@@ -3896,7 +3896,7 @@
       "recipient_id": "88b54a53-a6bb-87a0-c4c9-391906338911-C",
       "name": "SDV OFFICE SYSTEMS LLC",
       "uei": "H4F8YGMM78K6",
-      "amount": 568815904,
+      "amount": 568943633,
       "tags": [
         "sdvosb",
         "small"
@@ -4133,7 +4133,7 @@
       "recipient_id": "a3dca9a1-e9d8-84cf-319d-89482407e6a0-C",
       "name": "CHENEGA GLOBAL PROTECTION, LLC",
       "uei": "TL1KC3N18G37",
-      "amount": 535113523,
+      "amount": 535197196,
       "tags": [
         "8a",
         "small"
@@ -4143,7 +4143,7 @@
       "recipient_id": "89489661-f708-11de-514b-32f2cf26a42d-C",
       "name": "AKIMA INFRASTRUCTURE PROTECTION LLC",
       "uei": "WGN2KJJD27Q3",
-      "amount": 536087029,
+      "amount": 556491629,
       "tags": [
         "8a",
         "small"
@@ -4517,7 +4517,7 @@
       "recipient_id": "3b8298c2-5bfd-7fc4-bb07-ad4c20d92543-C",
       "name": "DH TECHNOLOGIES, INC.",
       "uei": "NKC2AB3ESFP5",
-      "amount": 490020628,
+      "amount": 490051269,
       "tags": [
         "hubzone",
         "small"
@@ -4578,7 +4578,7 @@
       "recipient_id": "42cd8754-63c7-5fcd-2bef-651175ecc88f-C",
       "name": "AXLE INFORMATICS, LLC",
       "uei": "J4DNP7JJ1MU3",
-      "amount": 474600617,
+      "amount": 474941128,
       "tags": [
         "wosb",
         "small"
@@ -4832,7 +4832,7 @@
       "recipient_id": "839e805e-7095-0376-08b1-f1e61beb9b66-C",
       "name": "MICROTECHNOLOGIES LLC",
       "uei": "CL69E7KATK59",
-      "amount": 452313547,
+      "amount": 452372816,
       "tags": [
         "sdvosb",
         "small"
@@ -4977,7 +4977,7 @@
       "recipient_id": "c37ed355-cb9c-bbe3-b51e-f1e8e6fb9923-C",
       "name": "CYNERGY PROFESSIONAL SYSTEMS LLC",
       "uei": "GK55J77VGN84",
-      "amount": 228274822,
+      "amount": 228300617,
       "tags": [
         "8a",
         "sdvosb",
@@ -5083,7 +5083,7 @@
       "recipient_id": "45e59e37-b289-1207-3481-6c9bea251dd8-C",
       "name": "TRILLAMED LLC",
       "uei": "GW9FLBWB5625",
-      "amount": 425343164,
+      "amount": 425406789,
       "tags": [
         "sdvosb",
         "small"
@@ -5212,7 +5212,7 @@
       "recipient_id": "729e2015-0309-7429-56c8-a6446b735171-C",
       "name": "IMPRES TECHNOLOGY SOLUTIONS, INC",
       "uei": "MSSQQ551LG41",
-      "amount": 408275883,
+      "amount": 408371612,
       "tags": [
         "8a",
         "hubzone",
@@ -5824,7 +5824,7 @@
       "recipient_id": "5ca88440-a6c3-e664-edc6-4cff137c4fa1-C",
       "name": "GREENBRIER GOVERNMENT SOLUTIONS INC",
       "uei": "KVMTJANNET58",
-      "amount": 363707850,
+      "amount": 363714197,
       "tags": [
         "8a",
         "sdvosb",
@@ -6596,7 +6596,7 @@
       "recipient_id": "385fc558-6774-83d9-9b51-953dec04283b-C",
       "name": "BAHFED CORP",
       "uei": "TQ2KDQLRL8F1",
-      "amount": 324773859,
+      "amount": 324891728,
       "tags": [
         "hubzone",
         "small"
@@ -6669,7 +6669,7 @@
       "recipient_id": "8668bb72-3879-dbd8-7126-1288a2e04a0d-C",
       "name": "BERING STRAITS PROFESSIONAL SERVICES, LLC",
       "uei": "L8BNTYVF45P7",
-      "amount": 297973292,
+      "amount": 298021531,
       "tags": [
         "8a",
         "small"
@@ -6842,7 +6842,7 @@
       "recipient_id": "a9ff02da-1226-e308-fea0-1b7c391e8afe-C",
       "name": "RICHARD GROUP LLC",
       "uei": "QST7A5N63TL4",
-      "amount": 244192535,
+      "amount": 244207299,
       "tags": [
         "sdvosb",
         "small"
@@ -6996,7 +6996,7 @@
       "recipient_id": "b8e9bca3-d236-b6e9-1384-a45afa5d9e98-C",
       "name": "REGAN TECHNOLOGIES CORP",
       "uei": "PJ2BS3KYWKS5",
-      "amount": 291194591,
+      "amount": 291568606,
       "tags": [
         "sdvosb",
         "small"
@@ -7127,7 +7127,7 @@
       "recipient_id": "4c61a834-8a33-b7ca-aaa3-d58f9baf2e49-C",
       "name": "REDHAWK IT SOLUTIONS, LLC",
       "uei": "QGAAEMCMJXQ7",
-      "amount": 292658816,
+      "amount": 292673200,
       "tags": [
         "8a",
         "sdvosb",
@@ -7886,7 +7886,7 @@
       "recipient_id": "f0b5ad28-54d1-49a3-e86c-e3dd896cce70-C",
       "name": "ACTION FACILITIES MANAGEMENT INC",
       "uei": "HB9HZZ9R8AX4",
-      "amount": 260941648,
+      "amount": 260947882,
       "tags": [
         "8a",
         "wosb",
@@ -7954,7 +7954,7 @@
       "recipient_id": "7c15ae44-0a7a-b287-d880-77e4e6b3bc29-C",
       "name": "ECHELON SERVICES, LLC",
       "uei": "V6WFXPAQNYC7",
-      "amount": 263653809,
+      "amount": 263834705,
       "tags": [
         "8a",
         "small"
@@ -8093,7 +8093,7 @@
       "recipient_id": "bdd5f849-ac5b-3acf-dd57-ab2a84b3335e-C",
       "name": "BEACON POINT ASSOCIATES LLC",
       "uei": "L97MMG5VW9N7",
-      "amount": 261941666,
+      "amount": 261991161,
       "tags": [
         "sdvosb",
         "small"
@@ -8119,7 +8119,7 @@
       "recipient_id": "b3bf0045-a393-0c84-7e1c-41efc4b25c9e-C",
       "name": "ENTERPRISE TECHNOLOGY SOLUTIONS, INC.",
       "uei": "FBRMCGPMN963",
-      "amount": 194049898,
+      "amount": 194146250,
       "tags": [
         "wosb",
         "hubzone",
@@ -8613,7 +8613,7 @@
       "recipient_id": "0eb731a1-05a5-3ded-505b-64c2af785b40-C",
       "name": "VALIANT SOLUTIONS, LLC",
       "uei": "GKF8ERUXED41",
-      "amount": 233535798,
+      "amount": 233261274,
       "tags": [
         "hubzone",
         "small"
@@ -8977,7 +8977,7 @@
       "recipient_id": "6185f9d1-db2b-d628-2eb4-6958d29d264b-C",
       "name": "NATIONWIDE IT SERVICES INC",
       "uei": "RR2VC8Y3MK47",
-      "amount": 225155001,
+      "amount": 225579552,
       "tags": [
         "8a",
         "sdvosb",
@@ -8995,7 +8995,7 @@
       "recipient_id": "e1b55302-90bb-96ac-3428-ed567cfa9713-C",
       "name": "RSI-QUANTITECH JV LLC",
       "uei": "WGPCPHF95RY6",
-      "amount": 222497785,
+      "amount": 236568942,
       "tags": [
         "sdvosb",
         "small"
@@ -9049,7 +9049,7 @@
       "recipient_id": "9371b086-8782-4452-2811-e33b46e17b11-C",
       "name": "VETERANS HEALTHCARE SUPPLY SOLUTIONS, INC",
       "uei": "TLTXKMLQEYU9",
-      "amount": 227432129,
+      "amount": 227453734,
       "tags": [
         "sdvosb",
         "small"
@@ -9377,7 +9377,7 @@
       "recipient_id": "ded7256c-011c-2248-ec90-35326ab8066e-C",
       "name": "AKIMA GLOBAL LOGISTICS, LLC",
       "uei": "NDKZZ567K4E5",
-      "amount": 213443942,
+      "amount": 213448149,
       "tags": [
         "8a",
         "small"
@@ -10385,7 +10385,7 @@
       "recipient_id": "893587cf-63e4-af28-7da6-82c2eb7b651f-C",
       "name": "OLGOONIK ENTERPRISES, LLC",
       "uei": "NTJRK3T2CKN7",
-      "amount": 209748597,
+      "amount": 209722204,
       "tags": [
         "8a",
         "small"
@@ -10648,7 +10648,7 @@
       "recipient_id": "9314c6ca-e51e-b4bb-64f5-29f569b38735-C",
       "name": "NETWORK DESIGNS, INC.",
       "uei": "LCT9TCMAMQ11",
-      "amount": 187453408,
+      "amount": 187419391,
       "tags": [
         "sdvosb",
         "small"
@@ -10932,7 +10932,7 @@
       "recipient_id": "ba818f6b-7043-e410-2aba-d1802ba9776c-C",
       "name": "ANSIBLE GOVERNMENT SOLUTIONS LLC",
       "uei": "HJJHWA9KNKG7",
-      "amount": 182104953,
+      "amount": 181859252,
       "tags": [
         "sdvosb",
         "small"
@@ -11092,7 +11092,7 @@
       "recipient_id": "ce4a7714-d97d-ddd7-307e-6b02b759368b-C",
       "name": "PDS CONSULTANTS, INC",
       "uei": "QJCRZEEDJNC8",
-      "amount": 183167135,
+      "amount": 183698921,
       "tags": [
         "sdvosb",
         "small"
@@ -11591,7 +11591,7 @@
       "recipient_id": "78ce2c19-d730-7658-7267-f323436e66d9-C",
       "name": "NEXTGEN FEDERAL SYSTEMS LLC",
       "uei": "N1M7HLLHNSU9",
-      "amount": 171280045,
+      "amount": 175998990,
       "tags": [
         "hubzone",
         "small"
@@ -12667,7 +12667,7 @@
       "recipient_id": "05f4c3b8-fb13-5c77-c51d-13487de0d5df-C",
       "name": "CHENEGA NASWIK INTERNATIONAL LLC",
       "uei": "MK6RH2FYHUV9",
-      "amount": 179136573,
+      "amount": 179186549,
       "tags": [
         "8a",
         "small"
@@ -13002,7 +13002,7 @@
       "recipient_id": "90918c7c-dc11-8a18-8e49-117be517b13f-C",
       "name": "CITADEL FEDERAL SOLUTIONS LLC",
       "uei": "C14HB3PU7M24",
-      "amount": 151597997,
+      "amount": 165591977,
       "tags": [
         "sdvosb",
         "small"
@@ -15335,7 +15335,7 @@
       "recipient_id": "3e94ed3b-99b6-39e9-db14-e8356b37bd0c-C",
       "name": "RITZ CONSTRUCTION INC",
       "uei": "GR8LJ61N3PM5",
-      "amount": 131439520,
+      "amount": 131449968,
       "tags": [
         "8a",
         "wosb",
@@ -20487,7 +20487,7 @@
       "recipient_id": "6b9d24ec-5f89-39bb-259c-27d056090d41-C",
       "name": "CAYUSE FEDERAL SERVICES LLC",
       "uei": "FQDQNUJ7ZMN4",
-      "amount": 94664746,
+      "amount": 94714746,
       "tags": [
         "8a",
         "hubzone",
@@ -20779,7 +20779,7 @@
       "recipient_id": "cc3446f9-7140-91c8-1519-8321ebdd7156-C",
       "name": "INSIGHTS TRAINING GROUP, LLC",
       "uei": "D45ZMMVND3V8",
-      "amount": 92686681,
+      "amount": 97385422,
       "tags": [
         "wosb",
         "hubzone",
