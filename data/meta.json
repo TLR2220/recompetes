@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:20:26.021852+00:00",
+  "generated_at": "2026-12-08T23:38:29.902772+00:00",
   "labels": {
     "obligations_window": "Oct 1, 2023 – Dec 8, 2026",
     "awards_since": "Oct 1, 2019",
@@ -25,7 +25,7 @@
   "sources": {
     "usaspending": {
       "ok": true,
-      "fetched_at": "2026-12-08T02:20:26.022001+00:00",
+      "fetched_at": "2026-12-08T23:38:29.902863+00:00",
       "error": null,
       "kept_previous": false,
       "contractors": 2758,
@@ -35,11 +35,11 @@
     },
     "sam": {
       "ok": true,
-      "fetched_at": "2026-12-08T02:19:50.842872+00:00",
+      "fetched_at": "2026-12-08T23:38:16.899916+00:00",
       "error": null,
       "kept_previous": false,
       "notices": 1800,
-      "extract_modified": "Mon, 07 Dec 2026 04:30:18 GMT"
+      "extract_modified": "Tue, 08 Dec 2026 04:30:18 GMT"
     }
   }
 }
