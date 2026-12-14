@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T04:42:01.185453+00:00",
+  "generated_at": "2026-12-14T03:53:06.488373+00:00",
   "labels": {
-    "obligations_window": "Oct 1, 2023 – Dec 13, 2026",
+    "obligations_window": "Oct 1, 2023 – Dec 14, 2026",
     "awards_since": "Oct 1, 2019",
     "recompete_horizon": "18 months",
     "recompete_horizon_days": 540,
@@ -11,8 +11,8 @@
   "counts": {
     "profiled": 2758,
     "searchable": 14475,
-    "recompetes": 4711,
-    "recompetes_all": 4930,
+    "recompetes": 4708,
+    "recompetes_all": 4920,
     "states": 56,
     "notices": 1800
   },
@@ -25,17 +25,17 @@
   "sources": {
     "usaspending": {
       "ok": true,
-      "fetched_at": "2026-12-13T04:42:01.185543+00:00",
+      "fetched_at": "2026-12-14T03:53:06.488468+00:00",
       "error": null,
       "kept_previous": false,
       "contractors": 2758,
       "searchable": 14475,
-      "recompetes": 4711,
+      "recompetes": 4708,
       "failures": 0
     },
     "sam": {
       "ok": true,
-      "fetched_at": "2026-12-13T04:41:40.038709+00:00",
+      "fetched_at": "2026-12-14T03:52:29.064264+00:00",
       "error": null,
       "kept_previous": false,
       "notices": 1800,
