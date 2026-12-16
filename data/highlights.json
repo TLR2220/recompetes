@@ -483,32 +483,32 @@
     {
       "slug": "department-of-defense",
       "name": "Department of Defense",
-      "amount": 1395105953301
+      "amount": 1395356984100
     },
     {
       "slug": "department-of-veterans-affairs",
       "name": "Department of Veterans Affairs",
-      "amount": 243767682762
+      "amount": 243823404429
     },
     {
       "slug": "department-of-energy",
       "name": "Department of Energy",
-      "amount": 158774006558
+      "amount": 158776762280
     },
     {
       "slug": "department-of-homeland-security",
       "name": "Department of Homeland Security",
-      "amount": 131097035370
+      "amount": 131266759256
     },
     {
       "slug": "general-services-administration",
       "name": "General Services Administration",
-      "amount": 81722610691
+      "amount": 81808303368
     },
     {
       "slug": "department-of-health-and-human-services",
       "name": "Department of Health and Human Services",
-      "amount": 78245140852
+      "amount": 78262804677
     }
   ],
   "states": [
