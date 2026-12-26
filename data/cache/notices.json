@@ -1,5 +1,26 @@
 {
   "by_id": {
+    "1600afabfef6489c8bf8ba9e028ecdde": {
+      "id": "1600afabfef6489c8bf8ba9e028ecdde",
+      "title": "Contract m00264-26-c-0001 justification and approval for use of other than full and open competition",
+      "solicitation": "M00264-27-JA-006",
+      "agency": "Dept of Defense",
+      "office": "Commander",
+      "type": "Justification",
+      "posted": "2026-12-25",
+      "posted_at": "2026-12-25 22:10:28",
+      "deadline": "",
+      "deadline_at": "",
+      "set_aside": "No set-aside",
+      "set_aside_bucket": "open",
+      "naics": "541990",
+      "state": "VA",
+      "city": "Quantico",
+      "contact_name": "Christian Hernandez Soto",
+      "contact_email": "christian.hernandezsoto@usmc.mil",
+      "link": "https://sam.gov/workspace/contract/opp/1600afabfef6489c8bf8ba9e028ecdde/view",
+      "description": "This contract action is for the continued provision of critical, highly specialized services for the Marine Corps Forces, Central Command (MARCENT) Operations, Analysis, Management Services (OAMS) requirement using other than full and open competition procedures. This is a non-competitive action to expedite a contract bridge consisting of a hybrid, firm-fixed price (FFP) and cost reimbursement (CR) contract.…"
+    },
     "6a211372d0384a32b655fbc3afd6b9cf": {
       "id": "6a211372d0384a32b655fbc3afd6b9cf",
       "title": "WLA Janitorial Services",
@@ -37778,28 +37799,7 @@
       "contact_email": "Angel.Garay@va.gov",
       "link": "https://sam.gov/workspace/contract/opp/f99c57cb4e714389ae11d5d4d85bded3/view",
       "description": "The purpose of this amendment is to extend the response due date from DEC 22, 2026, to DEC 29, 2026. Another amendment will be published to post responses to the questions submitted. There are no additional change to the terms and conditions of the solicitation."
-    },
-    "25f57b630e0a4e6185eda1a0e1395654": {
-      "id": "25f57b630e0a4e6185eda1a0e1395654",
-      "title": "USNS Charles Drew Vehicle Rental",
-      "solicitation": "N6264927_122026_USNSCharlesDrew_VehicleRental",
-      "agency": "Dept of Defense",
-      "office": "Navsup Flt Log Ctr Yokosuka",
-      "type": "Combined Synopsis/Solicitation",
-      "posted": "2026-12-21",
-      "posted_at": "2026-12-21 18:31:02",
-      "deadline": "2026-12-23",
-      "deadline_at": "2026-12-23T08:30:00+09:00",
-      "set_aside": "Small Business Set Aside - Total",
-      "set_aside_bucket": "small",
-      "naics": "532111",
-      "state": "GU",
-      "city": "Santa Rita",
-      "contact_name": "Rafael Eladio M. Battung",
-      "contact_email": "rafaeleladio.m.battung.civ@us.navy.mil",
-      "link": "https://sam.gov/workspace/contract/opp/25f57b630e0a4e6185eda1a0e1395654/view",
-      "description": "**************************************************************************** solicitation – USNS charles drew vehicle rental requirement **************************************************************************** issue date of solicitation: december 22, 2026 solicitation number: N/A this requirement is restricted to contractors holding the following active blanket purchase agreements (bpas): n6824624a0001,…"
     }
   },
-  "extract_modified": "Fri, 25 Dec 2026 04:30:20 GMT"
+  "extract_modified": "Sat, 26 Dec 2026 04:30:19 GMT"
 }
